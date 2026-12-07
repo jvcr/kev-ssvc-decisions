@@ -1,9 +1,9 @@
 Scope of this licence
 
-Vektor's own work in this repository is dedicated to the public domain under
+Nolgard's own work in this repository is dedicated to the public domain under
 CC0 1.0 Universal (full text below). This covers the decision values, the
 decision inputs and their source names, the policy floor codes, the links to
-vektor.jvcr.se, the layout of data/kev.csv and data/kev.json, the README, and
+nolgard.com, the layout of data/kev.csv and data/kev.json, the README, and
 scripts/build.mjs.
 
 Third-party data in this repository keeps its own terms:

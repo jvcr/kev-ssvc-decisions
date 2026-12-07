@@ -10,7 +10,7 @@ This file republishes only the KEV fields listed above. The KEV `shortDescriptio
 
 ## CISA Vulnrichment (SSVC values)
 
-Where a CVE record carries CISA's own SSVC values (Automatable, Technical Impact) from [CISA Vulnrichment](https://github.com/cisagov/vulnrichment), Vektor uses them as decision inputs and names the source `CISA SSVC`. Vulnrichment is published under CC0 1.0.
+Where a CVE record carries CISA's own SSVC values (Automatable, Technical Impact) from [CISA Vulnrichment](https://github.com/cisagov/vulnrichment), Nolgard uses them as decision inputs and names the source `CISA SSVC`. Vulnrichment is published under CC0 1.0.
 
 ## FIRST EPSS
 
@@ -18,10 +18,10 @@ EPSS scores (`epss`, `epss_percentile`, `epss_date`) are from the Exploit Predic
 
 Jacobs, J., Romanosky, S., Edwards, B., Roytman, M., and Adjerid, I. Exploit Prediction Scoring System (EPSS). https://www.first.org/epss/
 
-Scores reach this file through Vektor, which loads the daily EPSS snapshot. The score date is in `epss_date`.
+Scores reach this file through Nolgard, which loads the daily EPSS snapshot. The score date is in `epss_date`.
 
-## Vektor
+## Nolgard
 
-The decision (`decision`, `decision_label`, `ssvc_table_result`, `sla_days`, `policy_floor`), its inputs and their source names, `decision_model_version` and `vektor_url` are computed by [Vektor](https://vektor.jvcr.se) and dedicated to the public domain under CC0 1.0 (see [LICENSE](LICENSE)). Attribution is welcome but not required. The rules are described on the [methodology page](https://vektor.jvcr.se/methodology).
+The decision (`decision`, `decision_label`, `ssvc_table_result`, `sla_days`, `policy_floor`), its inputs and their source names, `decision_model_version` and `vektor_url` are computed by [Nolgard](https://nolgard.com) and dedicated to the public domain under CC0 1.0 (see [LICENSE](LICENSE)). Attribution is welcome but not required. The rules are described on the [methodology page](https://nolgard.com/methodology).
 
 CVSS vectors used to derive `automatable` and `technical_impact` are not republished here; only the derived value and the name of its source are.

@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 // Builds data/kev.json, data/kev.csv and the README stats block.
-// Inputs: the CISA KEV catalog (CC0) and Vektor's public POST /api/triage (decision, inputs, EPSS), 500 ids per call.
+// Inputs: the CISA KEV catalog (CC0) and Nolgard's public POST /api/triage (decision, inputs, EPSS), 500 ids per call.
 // No secrets: both endpoints are public. Usage: node scripts/build.mjs
 import { mkdir, readFile, writeFile, rename } from 'node:fs/promises';
 import { dirname, resolve } from 'node:path';
@@ -8,7 +8,7 @@ import { fileURLToPath } from 'node:url';
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const KEV_FEED = 'https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json';
-const VEKTOR = 'https://vektor.jvcr.se';
+const NOLGARD = 'https://nolgard.com';
 const BATCH = 500;
 const UA = 'kev-ssvc-decisions (+https://github.com/jvcr/kev-ssvc-decisions)';
 // Fail instead of publishing a dump with many empty decisions (API outage, partial answer).
@@ -35,13 +35,13 @@ if (typeof kev.count === 'number' && kev.count !== ids.length) throw new Error(`
 
 const vektor = new Map();
 for (let i = 0; i < ids.length; i += BATCH) {
-  const body = await fetchJson(`${VEKTOR}/api/triage`, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ cves: ids.slice(i, i + BATCH) }) });
+  const body = await fetchJson(`${NOLGARD}/api/triage`, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ cves: ids.slice(i, i + BATCH) }) });
   for (const item of body.items ?? []) vektor.set(item.id, item);
 }
 const missing = ids.filter((id) => !vektor.has(id));
-if (missing.length > ids.length * MAX_MISSING_SHARE) throw new Error(`Vektor returned no row for ${missing.length} of ${ids.length} KEV CVEs`);
+if (missing.length > ids.length * MAX_MISSING_SHARE) throw new Error(`Nolgard returned no row for ${missing.length} of ${ids.length} KEV CVEs`);
 
-const FLOOR = { 'Vektor policy: active exploitation': 'active_exploitation', 'Vektor policy: CISA-confirmed ransomware': 'ransomware_network' };
+const FLOOR = { 'Nolgard policy: active exploitation': 'active_exploitation', 'Nolgard policy: CISA-confirmed ransomware': 'ransomware_network' };
 const floorCode = (reason) => reason ? Object.entries(FLOOR).find(([prefix]) => reason.startsWith(prefix))?.[1] ?? 'other' : null;
 const day = (s) => (typeof s === 'string' && s ? s.slice(0, 10) : null);
 
@@ -73,7 +73,7 @@ const records = kev.vulnerabilities.map((v) => {
       model_version: d.model_version,
     } : null,
     epss: item && item.epss != null ? { score: item.epss, percentile: item.epss_pct ?? null, date: day(item.epss_date) } : null,
-    vektor_url: `${VEKTOR}/cve/${v.cveID}`,
+    vektor_url: `${NOLGARD}/cve/${v.cveID}`,
   };
 }).sort((a, b) => (b.kev.date_added ?? '').localeCompare(a.kev.date_added ?? '') || a.cve_id.localeCompare(b.cve_id));
 
@@ -90,7 +90,7 @@ const doc = {
   sources: {
     kev: { name: 'CISA Known Exploited Vulnerabilities Catalog', url: KEV_FEED, license: 'CC0-1.0' },
     epss: { name: 'FIRST EPSS (Exploit Prediction Scoring System)', url: 'https://www.first.org/epss/', terms: 'Free to use; attribution requested by FIRST' },
-    decision: { name: 'Vektor', url: `${VEKTOR}/methodology`, license: 'CC0-1.0' },
+    decision: { name: 'Nolgard', url: `${NOLGARD}/methodology`, license: 'CC0-1.0' },
   },
   vulnerabilities: records,
 };
@@ -131,7 +131,7 @@ const atomic = async (path, text) => { await mkdir(dirname(path), { recursive: t
 await atomic(resolve(ROOT, 'data/kev.json'), JSON.stringify(doc, null, 1) + '\n');
 await atomic(resolve(ROOT, 'data/kev.csv'), csv);
 
-// README stats block: counts per decision and the latest KEV additions, each linked to its Vektor page.
+// README stats block: counts per decision and the latest KEV additions, each linked to its Nolgard page.
 const ORDER = ['act', 'attend', 'track_star', 'track'];
 const tally = new Map();
 for (const r of records) { const k = r.decision?.value ?? 'none'; tally.set(k, (tally.get(k) ?? 0) + 1); }
@@ -144,7 +144,7 @@ const stats = [
   '',
   '| Decision | Entries |',
   '|---|---|',
-  ...[...ORDER, 'none'].filter((k) => tally.has(k)).map((k) => `| ${k === 'none' ? 'No Vektor record yet' : `${labels[k]} (\`${k}\`)`} | ${tally.get(k)} |`),
+  ...[...ORDER, 'none'].filter((k) => tally.has(k)).map((k) => `| ${k === 'none' ? 'No Nolgard record yet' : `${labels[k]} (\`${k}\`)`} | ${tally.get(k)} |`),
   '',
   'Latest KEV additions:',
   '',
@@ -159,4 +159,4 @@ const a = readme.indexOf(START), b = readme.indexOf(END);
 if (a < 0 || b < a) throw new Error('README.md is missing the stats markers');
 await atomic(readmePath, `${readme.slice(0, a + START.length)}\n${stats}\n${readme.slice(b)}`);
 
-console.log(`KEV ${kev.catalogVersion}: ${records.length} entries, Vektor rows ${records.length - missing.length}, without record ${missing.length}, triage calls ${Math.ceil(ids.length / BATCH)}`);
+console.log(`KEV ${kev.catalogVersion}: ${records.length} entries, Nolgard rows ${records.length - missing.length}, without record ${missing.length}, triage calls ${Math.ceil(ids.length / BATCH)}`);
