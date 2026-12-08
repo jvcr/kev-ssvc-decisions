@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T19:08:41.491Z",
+ "generated_at": "2026-12-08T07:52:21.775Z",
  "count": 1815,
  "kev_catalog_version": "2026.12.07",
  "kev_date_released": "2026-12-07T17:52:49.0146Z",
@@ -47,11 +47,11 @@
      },
      "automatable": {
       "value": "no",
-      "source": "CVSS vector"
+      "source": "CISA SSVC"
      },
      "technical_impact": {
       "value": "total",
-      "source": "CVSS vector"
+      "source": "CISA SSVC"
      },
      "mission": "medium"
     },
