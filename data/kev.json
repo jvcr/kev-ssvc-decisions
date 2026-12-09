@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-08T07:52:21.775Z",
+ "generated_at": "2026-12-09T07:08:38.449Z",
  "count": 1815,
- "kev_catalog_version": "2026.12.07",
- "kev_date_released": "2026-12-07T17:52:49.0146Z",
+ "kev_catalog_version": "2026.12.08",
+ "kev_date_released": "2026-12-08T17:37:16.9325Z",
  "decision_model_version": "2026-10-26.r12",
  "mission_assumed": "medium",
  "without_vektor_record": [],
@@ -57,7 +57,11 @@
     },
     "model_version": "2026-10-26.r12"
    },
-   "epss": null,
+   "epss": {
+    "score": 0.03058,
+    "percentile": 0.88066,
+    "date": "2026-12-08"
+   },
    "vektor_url": "https://nolgard.com/cve/CVE-2026-145693"
   },
   {
@@ -94,9 +98,9 @@
     "model_version": "2026-10-26.r12"
    },
    "epss": {
-    "score": 0.02827,
-    "percentile": 0.8708,
-    "date": "2026-12-06"
+    "score": 0.04036,
+    "percentile": 0.90948,
+    "date": "2026-12-08"
    },
    "vektor_url": "https://nolgard.com/cve/CVE-2026-139934"
   },
@@ -134,9 +138,9 @@
     "model_version": "2026-10-26.r12"
    },
    "epss": {
-    "score": 0.03063,
-    "percentile": 0.88063,
-    "date": "2026-12-06"
+    "score": 0.32436,
+    "percentile": 0.9838,
+    "date": "2026-12-08"
    },
    "vektor_url": "https://nolgard.com/cve/CVE-2026-80325"
   },
@@ -414,9 +418,9 @@
     "model_version": "2026-10-26.r12"
    },
    "epss": {
-    "score": 0.05461,
-    "percentile": 0.93528,
-    "date": "2026-11-29"
+    "score": 0.54725,
+    "percentile": 0.99045,
+    "date": "2026-12-08"
    },
    "vektor_url": "https://nolgard.com/cve/CVE-2026-136716"
   },
@@ -1294,9 +1298,9 @@
     "model_version": "2026-10-26.r12"
    },
    "epss": {
-    "score": 0.70714,
-    "percentile": 0.99409,
-    "date": "2026-12-07"
+    "score": 0.69493,
+    "percentile": 0.99377,
+    "date": "2026-12-08"
    },
    "vektor_url": "https://nolgard.com/cve/CVE-2026-90436"
   },
@@ -3534,9 +3538,9 @@
     "model_version": "2026-10-26.r12"
    },
    "epss": {
-    "score": 0.83043,
-    "percentile": 0.99678,
-    "date": "2026-12-06"
+    "score": 0.79097,
+    "percentile": 0.99606,
+    "date": "2026-12-08"
    },
    "vektor_url": "https://nolgard.com/cve/CVE-2026-88771"
   },
@@ -5734,9 +5738,9 @@
     "model_version": "2026-10-26.r12"
    },
    "epss": {
-    "score": 0.01464,
-    "percentile": 0.73443,
-    "date": "2026-10-22"
+    "score": 0.18788,
+    "percentile": 0.97372,
+    "date": "2026-12-08"
    },
    "vektor_url": "https://nolgard.com/cve/CVE-2026-72529"
   },
@@ -6108,7 +6112,7 @@
     "vulnerability_name": "Metabase SQL Injection Vulnerability",
     "date_added": "2026-08-11",
     "due_date": "2026-08-14",
-    "known_ransomware_campaign_use": "Unknown"
+    "known_ransomware_campaign_use": "Known"
    },
    "decision": {
     "value": "act",
@@ -13174,9 +13178,9 @@
     "model_version": "2026-10-26.r12"
    },
    "epss": {
-    "score": 0.92263,
-    "percentile": 0.99822,
-    "date": "2026-12-06"
+    "score": 0.7808,
+    "percentile": 0.99583,
+    "date": "2026-12-08"
    },
    "vektor_url": "https://nolgard.com/cve/CVE-2025-8110"
   },
@@ -15214,9 +15218,9 @@
     "model_version": "2026-10-26.r12"
    },
    "epss": {
-    "score": 0.88503,
-    "percentile": 0.99775,
-    "date": "2026-10-22"
+    "score": 0.9723,
+    "percentile": 0.99894,
+    "date": "2026-12-08"
    },
    "vektor_url": "https://nolgard.com/cve/CVE-2021-43798"
   },
@@ -30854,9 +30858,9 @@
     "model_version": "2026-10-26.r12"
    },
    "epss": {
-    "score": 0.01024,
-    "percentile": 0.64724,
-    "date": "2026-12-06"
+    "score": 0.009,
+    "percentile": 0.61017,
+    "date": "2026-12-08"
    },
    "vektor_url": "https://nolgard.com/cve/CVE-2023-33107"
   },

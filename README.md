@@ -10,7 +10,7 @@ A GitHub Actions workflow rebuilds both files once a day and commits them when a
 ## Current snapshot
 
 <!-- stats:start -->
-Last build: 2026-12-08. KEV catalog 2026.12.07, 1815 entries.
+Last build: 2026-12-09. KEV catalog 2026.12.08, 1815 entries.
 
 | Decision | Entries |
 |---|---|
@@ -21,16 +21,16 @@ Latest KEV additions:
 
 | CVE | Vendor | Product | Added to KEV | Decision | EPSS |
 |---|---|---|---|---|---|
-| [CVE-2026-145693](https://nolgard.com/cve/CVE-2026-145693) | Microsoft | Exchange Server | 2026-12-07 | Fix this sprint |  |
-| [CVE-2026-139934](https://nolgard.com/cve/CVE-2026-139934) | Microsoft | Azure API Management (APIM) | 2026-12-04 | Fix now | 0.0283 |
-| [CVE-2026-80325](https://nolgard.com/cve/CVE-2026-80325) | Ping Identity | PingIDM | 2026-12-04 | Fix this sprint | 0.0306 |
+| [CVE-2026-145693](https://nolgard.com/cve/CVE-2026-145693) | Microsoft | Exchange Server | 2026-12-07 | Fix this sprint | 0.0306 |
+| [CVE-2026-139934](https://nolgard.com/cve/CVE-2026-139934) | Microsoft | Azure API Management (APIM) | 2026-12-04 | Fix now | 0.0404 |
+| [CVE-2026-80325](https://nolgard.com/cve/CVE-2026-80325) | Ping Identity | PingIDM | 2026-12-04 | Fix this sprint | 0.3244 |
 | [CVE-2026-80326](https://nolgard.com/cve/CVE-2026-80326) | Ping Identity | PingIDM | 2026-12-04 | Fix this sprint | 0.0253 |
 | [CVE-2026-87887](https://nolgard.com/cve/CVE-2026-87887) | Acronis | Acronis Backup | 2026-12-03 | Fix this sprint | 0.0184 |
 | [CVE-2026-125160](https://nolgard.com/cve/CVE-2026-125160) | TYPO3 | TYPO3 CMS | 2026-11-30 | Fix this sprint | 0.0092 |
 | [CVE-2026-61500](https://nolgard.com/cve/CVE-2026-61500) | Rejetto | HTTP File Server (HFS) | 2026-11-30 | Fix now | 0.5532 |
 | [CVE-2026-120705](https://nolgard.com/cve/CVE-2026-120705) | OSGeo | GeoServer | 2026-11-27 | Fix this sprint | 0.4019 |
 | [CVE-2026-129243](https://nolgard.com/cve/CVE-2026-129243) | OSGeo | GeoServer | 2026-11-27 | Fix this sprint | 0.3851 |
-| [CVE-2026-136716](https://nolgard.com/cve/CVE-2026-136716) | Drupal | Core | 2026-11-27 | Fix now | 0.0546 |
+| [CVE-2026-136716](https://nolgard.com/cve/CVE-2026-136716) | Drupal | Core | 2026-11-27 | Fix now | 0.5473 |
 | [CVE-2023-25914](https://nolgard.com/cve/CVE-2023-25914) | Danfoss | AK-SM 800A Series | 2026-11-25 | Fix this sprint | 0.0218 |
 | [CVE-2023-25915](https://nolgard.com/cve/CVE-2023-25915) | Danfoss | AK-SM 800A Series | 2026-11-25 | Fix this sprint | 0.0294 |
 | [CVE-2025-41450](https://nolgard.com/cve/CVE-2025-41450) | Danfoss | AK-SM 800A Series | 2026-11-25 | Fix this sprint | 0.0427 |
