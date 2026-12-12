@@ -10,32 +10,32 @@ A GitHub Actions workflow rebuilds both files once a day and commits them when a
 ## Current snapshot
 
 <!-- stats:start -->
-Last build: 2026-12-11. KEV catalog 2026.12.10, 1825 entries.
+Last build: 2026-12-12. KEV catalog 2026.12.11, 1826 entries.
 
 | Decision | Entries |
 |---|---|
-| Fix now (`act`) | 718 |
+| Fix now (`act`) | 719 |
 | Fix this sprint (`attend`) | 1107 |
 
 Latest KEV additions:
 
 | CVE | Vendor | Product | Added to KEV | Decision | EPSS |
 |---|---|---|---|---|---|
-| [CVE-2026-0342](https://nolgard.com/cve/CVE-2026-0342) | Palo Alto Networks | PAN-OS | 2026-12-10 | Fix this sprint | 0.0043 |
-| [CVE-2026-105519](https://nolgard.com/cve/CVE-2026-105519) | Microsoft | Windows | 2026-12-10 | Fix this sprint |  |
-| [CVE-2026-136858](https://nolgard.com/cve/CVE-2026-136858) | JetBrains | TeamCity | 2026-12-10 | Fix now | 0.0166 |
-| [CVE-2026-147577](https://nolgard.com/cve/CVE-2026-147577) | Fortinet | FortiAnalyzer and FortiManager | 2026-12-10 | Fix now | 0.0099 |
-| [CVE-2026-131530](https://nolgard.com/cve/CVE-2026-131530) | Cisco | Secure Email Gateway | 2026-12-09 | Fix this sprint | 0.0238 |
+| [CVE-2026-140097](https://nolgard.com/cve/CVE-2026-140097) | Vite | Vite | 2026-12-11 | Fix now | 0.0233 |
+| [CVE-2026-0342](https://nolgard.com/cve/CVE-2026-0342) | Palo Alto Networks | PAN-OS | 2026-12-10 | Fix this sprint | 0.0161 |
+| [CVE-2026-105519](https://nolgard.com/cve/CVE-2026-105519) | Microsoft | Windows | 2026-12-10 | Fix this sprint | 0.0948 |
+| [CVE-2026-136858](https://nolgard.com/cve/CVE-2026-136858) | JetBrains | TeamCity | 2026-12-10 | Fix now | 0.1079 |
+| [CVE-2026-147577](https://nolgard.com/cve/CVE-2026-147577) | Fortinet | FortiAnalyzer and FortiManager | 2026-12-10 | Fix now | 0.0400 |
+| [CVE-2026-131530](https://nolgard.com/cve/CVE-2026-131530) | Cisco | Secure Email Gateway | 2026-12-09 | Fix this sprint | 0.0997 |
 | [CVE-2026-142748](https://nolgard.com/cve/CVE-2026-142748) | Microsoft | .NET Framework | 2026-12-09 | Fix now | 0.9906 |
 | [CVE-2026-144435](https://nolgard.com/cve/CVE-2026-144435) | F5 | AI Guardrails and Red Team | 2026-12-09 | Fix this sprint | 0.0249 |
-| [CVE-2026-145717](https://nolgard.com/cve/CVE-2026-145717) | F5 | BIG-IP APM | 2026-12-09 | Fix now | 0.0436 |
-| [CVE-2026-23871](https://nolgard.com/cve/CVE-2026-23871) | Meta Platforms | WhatsApp | 2026-12-09 | Fix this sprint | 0.0147 |
-| [CVE-2026-52910](https://nolgard.com/cve/CVE-2026-52910) | Linux | Kernel | 2026-12-09 | Fix this sprint | 0.0041 |
-| [CVE-2026-145693](https://nolgard.com/cve/CVE-2026-145693) | Microsoft | Exchange Server | 2026-12-07 | Fix this sprint | 0.0306 |
+| [CVE-2026-145717](https://nolgard.com/cve/CVE-2026-145717) | F5 | BIG-IP APM | 2026-12-09 | Fix now | 0.1246 |
+| [CVE-2026-23871](https://nolgard.com/cve/CVE-2026-23871) | Meta Platforms | WhatsApp | 2026-12-09 | Fix this sprint | 0.0159 |
+| [CVE-2026-52910](https://nolgard.com/cve/CVE-2026-52910) | Linux | Kernel | 2026-12-09 | Fix this sprint | 0.0036 |
+| [CVE-2026-145693](https://nolgard.com/cve/CVE-2026-145693) | Microsoft | Exchange Server | 2026-12-07 | Fix this sprint | 0.2379 |
 | [CVE-2026-139934](https://nolgard.com/cve/CVE-2026-139934) | Microsoft | Azure API Management (APIM) | 2026-12-04 | Fix now | 0.0973 |
 | [CVE-2026-80325](https://nolgard.com/cve/CVE-2026-80325) | Ping Identity | PingIDM | 2026-12-04 | Fix this sprint | 0.3244 |
 | [CVE-2026-80326](https://nolgard.com/cve/CVE-2026-80326) | Ping Identity | PingIDM | 2026-12-04 | Fix this sprint | 0.0253 |
-| [CVE-2026-87887](https://nolgard.com/cve/CVE-2026-87887) | Acronis | Acronis Backup | 2026-12-03 | Fix this sprint | 0.0483 |
 <!-- stats:end -->
 
 ## Fields
