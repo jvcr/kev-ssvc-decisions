@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-15T16:14:08.023Z",
- "count": 1826,
- "kev_catalog_version": "2026.12.11",
- "kev_date_released": "2026-12-11T20:18:40.5654Z",
+ "generated_at": "2026-12-16T09:57:32.338Z",
+ "count": 1828,
+ "kev_catalog_version": "2026.12.15",
+ "kev_date_released": "2026-12-15T17:48:53.3599Z",
  "decision_model_version": "2026-10-26.r12",
  "mission_assumed": "medium",
  "without_vektor_record": [],
@@ -24,6 +24,86 @@
   }
  },
  "vulnerabilities": [
+  {
+   "cve_id": "CVE-2026-123903",
+   "kev": {
+    "vendor_project": "Broadcom",
+    "product": "VMware vCenter Server",
+    "vulnerability_name": "Broadcom VMware vCenter Server Improper Authentication Vulnerability",
+    "date_added": "2026-12-15",
+    "due_date": "2026-12-18",
+    "known_ransomware_campaign_use": "Unknown"
+   },
+   "decision": {
+    "value": "act",
+    "label": "Fix now",
+    "ssvc_table_result": "Act",
+    "sla_days": 3,
+    "policy_floor": null,
+    "inputs": {
+     "exploitation": {
+      "value": "active",
+      "source": "CISA KEV"
+     },
+     "automatable": {
+      "value": "yes",
+      "source": "CISA SSVC"
+     },
+     "technical_impact": {
+      "value": "total",
+      "source": "CISA SSVC"
+     },
+     "mission": "medium"
+    },
+    "model_version": "2026-10-26.r12"
+   },
+   "epss": {
+    "score": 0.20709,
+    "percentile": 0.97604,
+    "date": "2026-12-06"
+   },
+   "vektor_url": "https://nolgard.com/cve/CVE-2026-123903"
+  },
+  {
+   "cve_id": "CVE-2026-142119",
+   "kev": {
+    "vendor_project": "ONLYOFFICE",
+    "product": "Workspace",
+    "vulnerability_name": "ONLYOFFICE Workspace Insufficient Verification of Data Authenticity Vulnerability",
+    "date_added": "2026-12-15",
+    "due_date": "2026-12-18",
+    "known_ransomware_campaign_use": "Unknown"
+   },
+   "decision": {
+    "value": "act",
+    "label": "Fix now",
+    "ssvc_table_result": "Act",
+    "sla_days": 3,
+    "policy_floor": null,
+    "inputs": {
+     "exploitation": {
+      "value": "active",
+      "source": "CISA KEV"
+     },
+     "automatable": {
+      "value": "yes",
+      "source": "CISA SSVC"
+     },
+     "technical_impact": {
+      "value": "total",
+      "source": "CISA SSVC"
+     },
+     "mission": "medium"
+    },
+    "model_version": "2026-10-26.r12"
+   },
+   "epss": {
+    "score": 0.05861,
+    "percentile": 0.93503,
+    "date": "2026-12-15"
+   },
+   "vektor_url": "https://nolgard.com/cve/CVE-2026-142119"
+  },
   {
    "cve_id": "CVE-2026-140097",
    "kev": {
@@ -17712,14 +17792,14 @@
     "vulnerability_name": "CrushFTP Unprotected Alternate Channel Vulnerability",
     "date_added": "2025-07-22",
     "due_date": "2025-08-12",
-    "known_ransomware_campaign_use": "Unknown"
+    "known_ransomware_campaign_use": "Known"
    },
    "decision": {
-    "value": "attend",
-    "label": "Fix this sprint",
+    "value": "act",
+    "label": "Fix now",
     "ssvc_table_result": "Attend",
-    "sla_days": 14,
-    "policy_floor": null,
+    "sla_days": 3,
+    "policy_floor": "ransomware_network",
     "inputs": {
      "exploitation": {
       "value": "active",
@@ -34872,7 +34952,7 @@
     "vulnerability_name": "VMware Tools Authentication Bypass Vulnerability",
     "date_added": "2023-06-23",
     "due_date": "2023-07-14",
-    "known_ransomware_campaign_use": "Unknown"
+    "known_ransomware_campaign_use": "Known"
    },
    "decision": {
     "value": "attend",
