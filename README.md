@@ -10,32 +10,32 @@ A GitHub Actions workflow rebuilds both files once a day and commits them when a
 ## Current snapshot
 
 <!-- stats:start -->
-Last build: 2026-12-16. KEV catalog 2026.12.15, 1828 entries.
+Last build: 2026-12-17. KEV catalog 2026.12.16, 1850 entries.
 
 | Decision | Entries |
 |---|---|
-| Fix now (`act`) | 722 |
-| Fix this sprint (`attend`) | 1106 |
+| Fix now (`act`) | 731 |
+| Fix this sprint (`attend`) | 1119 |
 
 Latest KEV additions:
 
 | CVE | Vendor | Product | Added to KEV | Decision | EPSS |
 |---|---|---|---|---|---|
-| [CVE-2026-123903](https://nolgard.com/cve/CVE-2026-123903) | Broadcom | VMware vCenter Server | 2026-12-15 | Fix now | 0.2071 |
-| [CVE-2026-142119](https://nolgard.com/cve/CVE-2026-142119) | ONLYOFFICE | Workspace | 2026-12-15 | Fix now | 0.0586 |
-| [CVE-2026-140097](https://nolgard.com/cve/CVE-2026-140097) | Vite | Vite | 2026-12-11 | Fix now | 0.0462 |
-| [CVE-2026-0342](https://nolgard.com/cve/CVE-2026-0342) | Palo Alto Networks | PAN-OS | 2026-12-10 | Fix this sprint | 0.0161 |
-| [CVE-2026-105519](https://nolgard.com/cve/CVE-2026-105519) | Microsoft | Windows | 2026-12-10 | Fix this sprint | 0.8794 |
-| [CVE-2026-136858](https://nolgard.com/cve/CVE-2026-136858) | JetBrains | TeamCity | 2026-12-10 | Fix now | 0.6850 |
-| [CVE-2026-147577](https://nolgard.com/cve/CVE-2026-147577) | Fortinet | FortiAnalyzer and FortiManager | 2026-12-10 | Fix now | 0.0400 |
-| [CVE-2026-131530](https://nolgard.com/cve/CVE-2026-131530) | Cisco | Secure Email Gateway | 2026-12-09 | Fix this sprint | 0.0997 |
-| [CVE-2026-142748](https://nolgard.com/cve/CVE-2026-142748) | Microsoft | .NET Framework | 2026-12-09 | Fix now | 0.9906 |
-| [CVE-2026-144435](https://nolgard.com/cve/CVE-2026-144435) | F5 | AI Guardrails and Red Team | 2026-12-09 | Fix this sprint | 0.0510 |
-| [CVE-2026-145717](https://nolgard.com/cve/CVE-2026-145717) | F5 | BIG-IP APM | 2026-12-09 | Fix now | 0.1246 |
-| [CVE-2026-23871](https://nolgard.com/cve/CVE-2026-23871) | Meta Platforms | WhatsApp | 2026-12-09 | Fix this sprint | 0.0266 |
-| [CVE-2026-52910](https://nolgard.com/cve/CVE-2026-52910) | Linux | Kernel | 2026-12-09 | Fix this sprint | 0.0066 |
-| [CVE-2026-145693](https://nolgard.com/cve/CVE-2026-145693) | Microsoft | Exchange Server | 2026-12-07 | Fix this sprint | 0.2379 |
-| [CVE-2026-139934](https://nolgard.com/cve/CVE-2026-139934) | Microsoft | Azure API Management (APIM) | 2026-12-04 | Fix now | 0.1168 |
+| [CVE-2022-0342](https://nolgard.com/cve/CVE-2022-0342) | Zyxel | Multiple Firewalls | 2026-12-16 | Fix now | 0.9487 |
+| [CVE-2022-26771](https://nolgard.com/cve/CVE-2022-26771) | Apple | Multiple Products | 2026-12-16 | Fix this sprint | 0.0110 |
+| [CVE-2022-32793](https://nolgard.com/cve/CVE-2022-32793) | Apple | Multiple Products | 2026-12-16 | Fix this sprint | 0.0119 |
+| [CVE-2023-45648](https://nolgard.com/cve/CVE-2023-45648) | Apache | Tomcat | 2026-12-16 | Fix this sprint | 0.0588 |
+| [CVE-2024-25608](https://nolgard.com/cve/CVE-2024-25608) | Liferay | Portal and DXP | 2026-12-16 | Fix this sprint | 0.0097 |
+| [CVE-2024-3157](https://nolgard.com/cve/CVE-2024-3157) | Google | Chromium | 2026-12-16 | Fix this sprint | 0.0085 |
+| [CVE-2024-37152](https://nolgard.com/cve/CVE-2024-37152) | Argo Project | Argo CD | 2026-12-16 | Fix this sprint | 0.0235 |
+| [CVE-2024-38474](https://nolgard.com/cve/CVE-2024-38474) | Apache | HTTP Server | 2026-12-16 | Fix now | 0.0246 |
+| [CVE-2025-29927](https://nolgard.com/cve/CVE-2025-29927) | Vercel | Next.js | 2026-12-16 | Fix now | 0.9922 |
+| [CVE-2025-4123](https://nolgard.com/cve/CVE-2025-4123) | Grafana | Grafana | 2026-12-16 | Fix this sprint | 0.9740 |
+| [CVE-2025-4388](https://nolgard.com/cve/CVE-2025-4388) | Liferay | Portal and DXP | 2026-12-16 | Fix this sprint | 0.0389 |
+| [CVE-2025-4576](https://nolgard.com/cve/CVE-2025-4576) | Liferay | Portal and DXP | 2026-12-16 | Fix this sprint | 0.0065 |
+| [CVE-2025-46337](https://nolgard.com/cve/CVE-2025-46337) | ADOdb | ADOdb | 2026-12-16 | Fix now | 0.0076 |
+| [CVE-2025-54249](https://nolgard.com/cve/CVE-2025-54249) | Adobe | Experience Manager | 2026-12-16 | Fix this sprint | 0.0215 |
+| [CVE-2026-120017](https://nolgard.com/cve/CVE-2026-120017) | SAP | NetWeaver AS ABAP and ABAP Platform | 2026-12-16 | Fix now | 0.0044 |
 <!-- stats:end -->
 
 ## Fields
