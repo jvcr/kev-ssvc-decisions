@@ -10,32 +10,32 @@ A GitHub Actions workflow rebuilds both files once a day and commits them when a
 ## Current snapshot
 
 <!-- stats:start -->
-Last build: 2026-12-17. KEV catalog 2026.12.16, 1850 entries.
+Last build: 2026-12-18. KEV catalog 2026.12.17, 1853 entries.
 
 | Decision | Entries |
 |---|---|
-| Fix now (`act`) | 731 |
-| Fix this sprint (`attend`) | 1119 |
+| Fix now (`act`) | 733 |
+| Fix this sprint (`attend`) | 1120 |
 
 Latest KEV additions:
 
 | CVE | Vendor | Product | Added to KEV | Decision | EPSS |
 |---|---|---|---|---|---|
-| [CVE-2022-0342](https://nolgard.com/cve/CVE-2022-0342) | Zyxel | Multiple Firewalls | 2026-12-16 | Fix now | 0.9487 |
-| [CVE-2022-26771](https://nolgard.com/cve/CVE-2022-26771) | Apple | Multiple Products | 2026-12-16 | Fix this sprint | 0.0110 |
-| [CVE-2022-32793](https://nolgard.com/cve/CVE-2022-32793) | Apple | Multiple Products | 2026-12-16 | Fix this sprint | 0.0119 |
-| [CVE-2023-45648](https://nolgard.com/cve/CVE-2023-45648) | Apache | Tomcat | 2026-12-16 | Fix this sprint | 0.0588 |
-| [CVE-2024-25608](https://nolgard.com/cve/CVE-2024-25608) | Liferay | Portal and DXP | 2026-12-16 | Fix this sprint | 0.0097 |
-| [CVE-2024-3157](https://nolgard.com/cve/CVE-2024-3157) | Google | Chromium | 2026-12-16 | Fix this sprint | 0.0085 |
-| [CVE-2024-37152](https://nolgard.com/cve/CVE-2024-37152) | Argo Project | Argo CD | 2026-12-16 | Fix this sprint | 0.0235 |
-| [CVE-2024-38474](https://nolgard.com/cve/CVE-2024-38474) | Apache | HTTP Server | 2026-12-16 | Fix now | 0.0246 |
+| [CVE-2026-133146](https://nolgard.com/cve/CVE-2026-133146) | Ping Identity | PingAM | 2026-12-17 | Fix now |  |
+| [CVE-2026-151754](https://nolgard.com/cve/CVE-2026-151754) | Barracuda Networks | Email Security Gateway (ESG) | 2026-12-17 | Fix now | 0.0115 |
+| [CVE-2026-154269](https://nolgard.com/cve/CVE-2026-154269) | Drupal | Core | 2026-12-17 | Fix this sprint |  |
+| [CVE-2022-0342](https://nolgard.com/cve/CVE-2022-0342) | Zyxel | Multiple Firewalls | 2026-12-16 | Fix now | 0.9993 |
+| [CVE-2022-26771](https://nolgard.com/cve/CVE-2022-26771) | Apple | Multiple Products | 2026-12-16 | Fix this sprint | 0.0234 |
+| [CVE-2022-32793](https://nolgard.com/cve/CVE-2022-32793) | Apple | Multiple Products | 2026-12-16 | Fix this sprint | 0.0190 |
+| [CVE-2023-45648](https://nolgard.com/cve/CVE-2023-45648) | Apache | Tomcat | 2026-12-16 | Fix this sprint | 0.2519 |
+| [CVE-2024-25608](https://nolgard.com/cve/CVE-2024-25608) | Liferay | Portal and DXP | 2026-12-16 | Fix this sprint | 0.0196 |
+| [CVE-2024-3157](https://nolgard.com/cve/CVE-2024-3157) | Google | Chromium | 2026-12-16 | Fix this sprint | 0.0164 |
+| [CVE-2024-37152](https://nolgard.com/cve/CVE-2024-37152) | Argo Project | Argo CD | 2026-12-16 | Fix this sprint | 0.1862 |
+| [CVE-2024-38474](https://nolgard.com/cve/CVE-2024-38474) | Apache | HTTP Server | 2026-12-16 | Fix now | 0.0411 |
 | [CVE-2025-29927](https://nolgard.com/cve/CVE-2025-29927) | Vercel | Next.js | 2026-12-16 | Fix now | 0.9922 |
-| [CVE-2025-4123](https://nolgard.com/cve/CVE-2025-4123) | Grafana | Grafana | 2026-12-16 | Fix this sprint | 0.9740 |
-| [CVE-2025-4388](https://nolgard.com/cve/CVE-2025-4388) | Liferay | Portal and DXP | 2026-12-16 | Fix this sprint | 0.0389 |
-| [CVE-2025-4576](https://nolgard.com/cve/CVE-2025-4576) | Liferay | Portal and DXP | 2026-12-16 | Fix this sprint | 0.0065 |
-| [CVE-2025-46337](https://nolgard.com/cve/CVE-2025-46337) | ADOdb | ADOdb | 2026-12-16 | Fix now | 0.0076 |
-| [CVE-2025-54249](https://nolgard.com/cve/CVE-2025-54249) | Adobe | Experience Manager | 2026-12-16 | Fix this sprint | 0.0215 |
-| [CVE-2026-120017](https://nolgard.com/cve/CVE-2026-120017) | SAP | NetWeaver AS ABAP and ABAP Platform | 2026-12-16 | Fix now | 0.0044 |
+| [CVE-2025-4123](https://nolgard.com/cve/CVE-2025-4123) | Grafana | Grafana | 2026-12-16 | Fix this sprint | 0.9881 |
+| [CVE-2025-4388](https://nolgard.com/cve/CVE-2025-4388) | Liferay | Portal and DXP | 2026-12-16 | Fix this sprint | 0.1656 |
+| [CVE-2025-4576](https://nolgard.com/cve/CVE-2025-4576) | Liferay | Portal and DXP | 2026-12-16 | Fix this sprint | 0.0351 |
 <!-- stats:end -->
 
 ## Fields
