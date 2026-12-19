@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-18T01:45:33.198Z",
- "count": 1853,
- "kev_catalog_version": "2026.12.17",
- "kev_date_released": "2026-12-17T20:04:47.4534Z",
+ "generated_at": "2026-12-19T01:41:10.530Z",
+ "count": 1861,
+ "kev_catalog_version": "2026.12.18",
+ "kev_date_released": "2026-12-18T19:46:51.5617Z",
  "decision_model_version": "2026-10-26.r12",
  "mission_assumed": "medium",
  "without_vektor_record": [],
@@ -24,6 +24,374 @@
   }
  },
  "vulnerabilities": [
+  {
+   "cve_id": "CVE-2026-146857",
+   "kev": {
+    "vendor_project": "Mitel",
+    "product": "MiCollab",
+    "vulnerability_name": "Mitel MiCollab SQL Injection Vulnerability",
+    "date_added": "2026-12-18",
+    "due_date": "2026-12-21",
+    "known_ransomware_campaign_use": "Unknown"
+   },
+   "decision": {
+    "value": "attend",
+    "label": "Fix this sprint",
+    "ssvc_table_result": "Attend",
+    "sla_days": 14,
+    "policy_floor": null,
+    "inputs": {
+     "exploitation": {
+      "value": "active",
+      "source": "CISA KEV"
+     },
+     "automatable": {
+      "value": "no",
+      "source": "CVSS vector"
+     },
+     "technical_impact": {
+      "value": "total",
+      "source": "CVSS vector"
+     },
+     "mission": "medium"
+    },
+    "model_version": "2026-10-26.r12"
+   },
+   "epss": null,
+   "vektor_url": "https://nolgard.com/cve/CVE-2026-146857"
+  },
+  {
+   "cve_id": "CVE-2026-146859",
+   "kev": {
+    "vendor_project": "Mitel",
+    "product": "MiCollab",
+    "vulnerability_name": "Mitel MiCollab OS Command Injection Vulnerability",
+    "date_added": "2026-12-18",
+    "due_date": "2026-12-21",
+    "known_ransomware_campaign_use": "Unknown"
+   },
+   "decision": {
+    "value": "attend",
+    "label": "Fix this sprint",
+    "ssvc_table_result": "Attend",
+    "sla_days": 14,
+    "policy_floor": null,
+    "inputs": {
+     "exploitation": {
+      "value": "active",
+      "source": "CISA KEV"
+     },
+     "automatable": {
+      "value": "no",
+      "source": "CISA SSVC"
+     },
+     "technical_impact": {
+      "value": "total",
+      "source": "CISA SSVC"
+     },
+     "mission": "medium"
+    },
+    "model_version": "2026-10-26.r12"
+   },
+   "epss": null,
+   "vektor_url": "https://nolgard.com/cve/CVE-2026-146859"
+  },
+  {
+   "cve_id": "CVE-2026-146868",
+   "kev": {
+    "vendor_project": "Mitel",
+    "product": "MiCollab and MiVoice",
+    "vulnerability_name": "Mitel MiCollab and MiVoice Unrestricted Upload of File with Dangerous Type Vulnerability",
+    "date_added": "2026-12-18",
+    "due_date": "2026-12-21",
+    "known_ransomware_campaign_use": "Unknown"
+   },
+   "decision": {
+    "value": "attend",
+    "label": "Fix this sprint",
+    "ssvc_table_result": "Attend",
+    "sla_days": 14,
+    "policy_floor": null,
+    "inputs": {
+     "exploitation": {
+      "value": "active",
+      "source": "CISA KEV"
+     },
+     "automatable": {
+      "value": "no",
+      "source": "CVSS vector"
+     },
+     "technical_impact": {
+      "value": "total",
+      "source": "CVSS vector"
+     },
+     "mission": "medium"
+    },
+    "model_version": "2026-10-26.r12"
+   },
+   "epss": null,
+   "vektor_url": "https://nolgard.com/cve/CVE-2026-146868"
+  },
+  {
+   "cve_id": "CVE-2026-146879",
+   "kev": {
+    "vendor_project": "Mitel",
+    "product": "MiCollab",
+    "vulnerability_name": "Mitel MiCollab Use of Hard-coded Credentials Vulnerability",
+    "date_added": "2026-12-18",
+    "due_date": "2026-12-21",
+    "known_ransomware_campaign_use": "Unknown"
+   },
+   "decision": {
+    "value": "attend",
+    "label": "Fix this sprint",
+    "ssvc_table_result": "Attend",
+    "sla_days": 14,
+    "policy_floor": null,
+    "inputs": {
+     "exploitation": {
+      "value": "active",
+      "source": "CISA KEV"
+     },
+     "automatable": {
+      "value": "yes",
+      "source": "CISA SSVC"
+     },
+     "technical_impact": {
+      "value": "partial",
+      "source": "CISA SSVC"
+     },
+     "mission": "medium"
+    },
+    "model_version": "2026-10-26.r12"
+   },
+   "epss": null,
+   "vektor_url": "https://nolgard.com/cve/CVE-2026-146879"
+  },
+  {
+   "cve_id": "CVE-2026-146888",
+   "kev": {
+    "vendor_project": "Mitel",
+    "product": "MiCollab",
+    "vulnerability_name": "Mitel MiCollab OS Command Injection Vulnerability",
+    "date_added": "2026-12-18",
+    "due_date": "2026-12-21",
+    "known_ransomware_campaign_use": "Unknown"
+   },
+   "decision": {
+    "value": "attend",
+    "label": "Fix this sprint",
+    "ssvc_table_result": "Attend",
+    "sla_days": 14,
+    "policy_floor": null,
+    "inputs": {
+     "exploitation": {
+      "value": "active",
+      "source": "CISA KEV"
+     },
+     "automatable": {
+      "value": "no",
+      "source": "CISA SSVC"
+     },
+     "technical_impact": {
+      "value": "total",
+      "source": "CISA SSVC"
+     },
+     "mission": "medium"
+    },
+    "model_version": "2026-10-26.r12"
+   },
+   "epss": null,
+   "vektor_url": "https://nolgard.com/cve/CVE-2026-146888"
+  },
+  {
+   "cve_id": "CVE-2026-152070",
+   "kev": {
+    "vendor_project": "Acronis",
+    "product": "Acronis Backup",
+    "vulnerability_name": "Acronis Backup Improper Authorization Vulnerability",
+    "date_added": "2026-12-18",
+    "due_date": "2027-01-01",
+    "known_ransomware_campaign_use": "Unknown"
+   },
+   "decision": {
+    "value": "attend",
+    "label": "Fix this sprint",
+    "ssvc_table_result": "Attend",
+    "sla_days": 14,
+    "policy_floor": null,
+    "inputs": {
+     "exploitation": {
+      "value": "active",
+      "source": "CISA KEV"
+     },
+     "automatable": {
+      "value": "no",
+      "source": "CVSS vector"
+     },
+     "technical_impact": {
+      "value": "total",
+      "source": "CVSS vector"
+     },
+     "mission": "medium"
+    },
+    "model_version": "2026-10-26.r12"
+   },
+   "epss": {
+    "score": 0.0014,
+    "percentile": 0.03416,
+    "date": "2026-12-18"
+   },
+   "vektor_url": "https://nolgard.com/cve/CVE-2026-152070"
+  },
+  {
+   "cve_id": "CVE-2026-152079",
+   "kev": {
+    "vendor_project": "Acronis",
+    "product": "Acronis Backup",
+    "vulnerability_name": "Acronis Backup OS Command Injection Vulnerability",
+    "date_added": "2026-12-18",
+    "due_date": "2027-01-01",
+    "known_ransomware_campaign_use": "Unknown"
+   },
+   "decision": {
+    "value": "attend",
+    "label": "Fix this sprint",
+    "ssvc_table_result": "Attend",
+    "sla_days": 14,
+    "policy_floor": null,
+    "inputs": {
+     "exploitation": {
+      "value": "active",
+      "source": "CISA KEV"
+     },
+     "automatable": {
+      "value": "no",
+      "source": "CVSS vector"
+     },
+     "technical_impact": {
+      "value": "total",
+      "source": "CVSS vector"
+     },
+     "mission": "medium"
+    },
+    "model_version": "2026-10-26.r12"
+   },
+   "epss": {
+    "score": 0.00818,
+    "percentile": 0.59009,
+    "date": "2026-12-18"
+   },
+   "vektor_url": "https://nolgard.com/cve/CVE-2026-152079"
+  },
+  {
+   "cve_id": "CVE-2026-155111",
+   "kev": {
+    "vendor_project": "Mitel",
+    "product": "MiCollab",
+    "vulnerability_name": "Mitel MiCollab Initialization of a Resource with an Insecure Default Vulnerability",
+    "date_added": "2026-12-18",
+    "due_date": "2026-12-21",
+    "known_ransomware_campaign_use": "Unknown"
+   },
+   "decision": {
+    "value": "act",
+    "label": "Fix now",
+    "ssvc_table_result": "Act",
+    "sla_days": 3,
+    "policy_floor": null,
+    "inputs": {
+     "exploitation": {
+      "value": "active",
+      "source": "CISA KEV"
+     },
+     "automatable": {
+      "value": "yes",
+      "source": "CVSS vector"
+     },
+     "technical_impact": {
+      "value": "total",
+      "source": "CVSS vector"
+     },
+     "mission": "medium"
+    },
+    "model_version": "2026-10-26.r12"
+   },
+   "epss": null,
+   "vektor_url": "https://nolgard.com/cve/CVE-2026-155111"
+  },
+  {
+   "cve_id": "CVE-2026-155112",
+   "kev": {
+    "vendor_project": "Mitel",
+    "product": "MiCollab",
+    "vulnerability_name": "Mitel MiCollab OS Command Injection Vulnerability",
+    "date_added": "2026-12-18",
+    "due_date": "2026-12-21",
+    "known_ransomware_campaign_use": "Unknown"
+   },
+   "decision": {
+    "value": "attend",
+    "label": "Fix this sprint",
+    "ssvc_table_result": "Attend",
+    "sla_days": 14,
+    "policy_floor": null,
+    "inputs": {
+     "exploitation": {
+      "value": "active",
+      "source": "CISA KEV"
+     },
+     "automatable": {
+      "value": "no",
+      "source": "CVSS vector"
+     },
+     "technical_impact": {
+      "value": "total",
+      "source": "CVSS vector"
+     },
+     "mission": "medium"
+    },
+    "model_version": "2026-10-26.r12"
+   },
+   "epss": null,
+   "vektor_url": "https://nolgard.com/cve/CVE-2026-155112"
+  },
+  {
+   "cve_id": "CVE-2026-155117",
+   "kev": {
+    "vendor_project": "Mitel",
+    "product": "MiCollab",
+    "vulnerability_name": "Mitel MiCollab Untrusted Search Path Vulnerability",
+    "date_added": "2026-12-18",
+    "due_date": "2026-12-21",
+    "known_ransomware_campaign_use": "Unknown"
+   },
+   "decision": {
+    "value": "attend",
+    "label": "Fix this sprint",
+    "ssvc_table_result": "Attend",
+    "sla_days": 14,
+    "policy_floor": null,
+    "inputs": {
+     "exploitation": {
+      "value": "active",
+      "source": "CISA KEV"
+     },
+     "automatable": {
+      "value": "no",
+      "source": "CVSS vector"
+     },
+     "technical_impact": {
+      "value": "total",
+      "source": "CVSS vector"
+     },
+     "mission": "medium"
+    },
+    "model_version": "2026-10-26.r12"
+   },
+   "epss": null,
+   "vektor_url": "https://nolgard.com/cve/CVE-2026-155117"
+  },
   {
    "cve_id": "CVE-2026-133146",
    "kev": {
@@ -57,7 +425,11 @@
     },
     "model_version": "2026-10-26.r12"
    },
-   "epss": null,
+   "epss": {
+    "score": 0.0085,
+    "percentile": 0.60004,
+    "date": "2026-12-18"
+   },
    "vektor_url": "https://nolgard.com/cve/CVE-2026-133146"
   },
   {
@@ -94,9 +466,9 @@
     "model_version": "2026-10-26.r12"
    },
    "epss": {
-    "score": 0.01145,
-    "percentile": 0.68357,
-    "date": "2026-12-17"
+    "score": 0.02296,
+    "percentile": 0.84181,
+    "date": "2026-12-18"
    },
    "vektor_url": "https://nolgard.com/cve/CVE-2026-151754"
   },
@@ -133,7 +505,11 @@
     },
     "model_version": "2026-10-26.r12"
    },
-   "epss": null,
+   "epss": {
+    "score": 0.00604,
+    "percentile": 0.50522,
+    "date": "2026-12-18"
+   },
    "vektor_url": "https://nolgard.com/cve/CVE-2026-154269"
   },
   {
@@ -210,9 +586,9 @@
     "model_version": "2026-10-26.r12"
    },
    "epss": {
-    "score": 0.02339,
-    "percentile": 0.84462,
-    "date": "2026-12-17"
+    "score": 0.028,
+    "percentile": 0.87204,
+    "date": "2026-12-18"
    },
    "vektor_url": "https://nolgard.com/cve/CVE-2022-26771"
   },
@@ -250,9 +626,9 @@
     "model_version": "2026-10-26.r12"
    },
    "epss": {
-    "score": 0.01897,
-    "percentile": 0.80724,
-    "date": "2026-12-17"
+    "score": 0.02247,
+    "percentile": 0.83822,
+    "date": "2026-12-18"
    },
    "vektor_url": "https://nolgard.com/cve/CVE-2022-32793"
   },
@@ -290,9 +666,9 @@
     "model_version": "2026-10-26.r12"
    },
    "epss": {
-    "score": 0.25193,
-    "percentile": 0.98023,
-    "date": "2026-12-17"
+    "score": 0.27812,
+    "percentile": 0.98178,
+    "date": "2026-12-18"
    },
    "vektor_url": "https://nolgard.com/cve/CVE-2023-45648"
   },
@@ -370,9 +746,9 @@
     "model_version": "2026-10-26.r12"
    },
    "epss": {
-    "score": 0.01638,
-    "percentile": 0.77614,
-    "date": "2026-12-17"
+    "score": 0.01849,
+    "percentile": 0.8023,
+    "date": "2026-12-18"
    },
    "vektor_url": "https://nolgard.com/cve/CVE-2024-3157"
   },
@@ -410,9 +786,9 @@
     "model_version": "2026-10-26.r12"
    },
    "epss": {
-    "score": 0.18624,
-    "percentile": 0.97397,
-    "date": "2026-12-17"
+    "score": 0.1999,
+    "percentile": 0.97563,
+    "date": "2026-12-18"
    },
    "vektor_url": "https://nolgard.com/cve/CVE-2024-37152"
   },
@@ -650,9 +1026,9 @@
     "model_version": "2026-10-26.r12"
    },
    "epss": {
-    "score": 0.01365,
-    "percentile": 0.73252,
-    "date": "2026-12-17"
+    "score": 0.01602,
+    "percentile": 0.77127,
+    "date": "2026-12-18"
    },
    "vektor_url": "https://nolgard.com/cve/CVE-2025-46337"
   },
@@ -690,9 +1066,9 @@
     "model_version": "2026-10-26.r12"
    },
    "epss": {
-    "score": 0.24631,
-    "percentile": 0.97979,
-    "date": "2026-12-17"
+    "score": 0.25785,
+    "percentile": 0.98061,
+    "date": "2026-12-18"
    },
    "vektor_url": "https://nolgard.com/cve/CVE-2025-54249"
   },
@@ -730,9 +1106,9 @@
     "model_version": "2026-10-26.r12"
    },
    "epss": {
-    "score": 0.00968,
-    "percentile": 0.63557,
-    "date": "2026-12-17"
+    "score": 0.0108,
+    "percentile": 0.66842,
+    "date": "2026-12-18"
    },
    "vektor_url": "https://nolgard.com/cve/CVE-2026-120017"
   },
@@ -810,9 +1186,9 @@
     "model_version": "2026-10-26.r12"
    },
    "epss": {
-    "score": 0.04795,
-    "percentile": 0.92347,
-    "date": "2026-12-17"
+    "score": 0.58129,
+    "percentile": 0.9913,
+    "date": "2026-12-18"
    },
    "vektor_url": "https://nolgard.com/cve/CVE-2026-142383"
   },
@@ -850,9 +1226,9 @@
     "model_version": "2026-10-26.r12"
    },
    "epss": {
-    "score": 0.74583,
-    "percentile": 0.99513,
-    "date": "2026-12-17"
+    "score": 0.79043,
+    "percentile": 0.99611,
+    "date": "2026-12-18"
    },
    "vektor_url": "https://nolgard.com/cve/CVE-2026-145705"
   },
@@ -890,9 +1266,9 @@
     "model_version": "2026-10-26.r12"
    },
    "epss": {
-    "score": 0.00788,
-    "percentile": 0.57987,
-    "date": "2026-12-17"
+    "score": 0.0086,
+    "percentile": 0.60328,
+    "date": "2026-12-18"
    },
    "vektor_url": "https://nolgard.com/cve/CVE-2026-41225"
   },
@@ -930,9 +1306,9 @@
     "model_version": "2026-10-26.r12"
    },
    "epss": {
-    "score": 0.01285,
-    "percentile": 0.7163,
-    "date": "2026-12-17"
+    "score": 0.01444,
+    "percentile": 0.74671,
+    "date": "2026-12-18"
    },
    "vektor_url": "https://nolgard.com/cve/CVE-2026-58072"
   },
@@ -970,9 +1346,9 @@
     "model_version": "2026-10-26.r12"
    },
    "epss": {
-    "score": 0.01531,
-    "percentile": 0.76098,
-    "date": "2026-12-17"
+    "score": 0.0163,
+    "percentile": 0.77521,
+    "date": "2026-12-18"
    },
    "vektor_url": "https://nolgard.com/cve/CVE-2026-58073"
   },
@@ -1010,9 +1386,9 @@
     "model_version": "2026-10-26.r12"
    },
    "epss": {
-    "score": 0.0081,
-    "percentile": 0.5869,
-    "date": "2026-12-17"
+    "score": 0.10476,
+    "percentile": 0.95971,
+    "date": "2026-12-18"
    },
    "vektor_url": "https://nolgard.com/cve/CVE-2026-86934"
   },
@@ -1615,86 +1991,6 @@
     "date": "2026-12-15"
    },
    "vektor_url": "https://nolgard.com/cve/CVE-2026-139934"
-  },
-  {
-   "cve_id": "CVE-2026-80325",
-   "kev": {
-    "vendor_project": "Ping Identity",
-    "product": "PingIDM",
-    "vulnerability_name": "Ping Identity PingIDM Incorrect Permission Assignment for Critical Resource Vulnerability",
-    "date_added": "2026-12-04",
-    "due_date": "2026-12-07",
-    "known_ransomware_campaign_use": "Unknown"
-   },
-   "decision": {
-    "value": "attend",
-    "label": "Fix this sprint",
-    "ssvc_table_result": "Attend",
-    "sla_days": 14,
-    "policy_floor": null,
-    "inputs": {
-     "exploitation": {
-      "value": "active",
-      "source": "CISA KEV"
-     },
-     "automatable": {
-      "value": "no",
-      "source": "CISA SSVC"
-     },
-     "technical_impact": {
-      "value": "total",
-      "source": "CISA SSVC"
-     },
-     "mission": "medium"
-    },
-    "model_version": "2026-10-26.r12"
-   },
-   "epss": {
-    "score": 0.37149,
-    "percentile": 0.98584,
-    "date": "2026-12-16"
-   },
-   "vektor_url": "https://nolgard.com/cve/CVE-2026-80325"
-  },
-  {
-   "cve_id": "CVE-2026-80326",
-   "kev": {
-    "vendor_project": "Ping Identity",
-    "product": "PingIDM",
-    "vulnerability_name": "Ping Identity PingIDM Improper Preservation of Permissions Vulnerability",
-    "date_added": "2026-12-04",
-    "due_date": "2026-12-07",
-    "known_ransomware_campaign_use": "Unknown"
-   },
-   "decision": {
-    "value": "attend",
-    "label": "Fix this sprint",
-    "ssvc_table_result": "Attend",
-    "sla_days": 14,
-    "policy_floor": null,
-    "inputs": {
-     "exploitation": {
-      "value": "active",
-      "source": "CISA KEV"
-     },
-     "automatable": {
-      "value": "no",
-      "source": "CISA SSVC"
-     },
-     "technical_impact": {
-      "value": "total",
-      "source": "CISA SSVC"
-     },
-     "mission": "medium"
-    },
-    "model_version": "2026-10-26.r12"
-   },
-   "epss": {
-    "score": 0.02527,
-    "percentile": 0.85449,
-    "date": "2026-12-06"
-   },
-   "vektor_url": "https://nolgard.com/cve/CVE-2026-80326"
   },
   {
    "cve_id": "CVE-2026-87887",
@@ -2570,9 +2866,9 @@
     "model_version": "2026-10-26.r12"
    },
    "epss": {
-    "score": 0.01102,
-    "percentile": 0.66876,
-    "date": "2026-12-06"
+    "score": 0.01185,
+    "percentile": 0.69444,
+    "date": "2026-12-18"
    },
    "vektor_url": "https://nolgard.com/cve/CVE-2025-42884"
   },
@@ -12770,9 +13066,9 @@
     "model_version": "2026-10-26.r12"
    },
    "epss": {
-    "score": 0.6363,
-    "percentile": 0.99217,
-    "date": "2026-10-22"
+    "score": 0.68764,
+    "percentile": 0.99368,
+    "date": "2026-12-18"
    },
    "vektor_url": "https://nolgard.com/cve/CVE-2021-22681"
   },
@@ -14290,9 +14586,9 @@
     "model_version": "2026-10-26.r12"
    },
    "epss": {
-    "score": 0.70823,
-    "percentile": 0.99411,
-    "date": "2026-12-06"
+    "score": 0.72898,
+    "percentile": 0.99471,
+    "date": "2026-12-18"
    },
    "vektor_url": "https://nolgard.com/cve/CVE-2026-21509"
   },
@@ -17650,9 +17946,9 @@
     "model_version": "2026-10-26.r12"
    },
    "epss": {
-    "score": 0.0139,
-    "percentile": 0.73325,
-    "date": "2026-12-06"
+    "score": 0.01273,
+    "percentile": 0.71428,
+    "date": "2026-12-18"
    },
    "vektor_url": "https://nolgard.com/cve/CVE-2025-38352"
   },
@@ -22250,9 +22546,9 @@
     "model_version": "2026-10-26.r12"
    },
    "epss": {
-    "score": 0.0389,
-    "percentile": 0.90585,
-    "date": "2026-12-06"
+    "score": 0.04293,
+    "percentile": 0.91593,
+    "date": "2026-12-18"
    },
    "vektor_url": "https://nolgard.com/cve/CVE-2025-24985"
   },

@@ -10,32 +10,32 @@ A GitHub Actions workflow rebuilds both files once a day and commits them when a
 ## Current snapshot
 
 <!-- stats:start -->
-Last build: 2026-12-18. KEV catalog 2026.12.17, 1853 entries.
+Last build: 2026-12-19. KEV catalog 2026.12.18, 1861 entries.
 
 | Decision | Entries |
 |---|---|
-| Fix now (`act`) | 733 |
-| Fix this sprint (`attend`) | 1120 |
+| Fix now (`act`) | 734 |
+| Fix this sprint (`attend`) | 1127 |
 
 Latest KEV additions:
 
 | CVE | Vendor | Product | Added to KEV | Decision | EPSS |
 |---|---|---|---|---|---|
-| [CVE-2026-133146](https://nolgard.com/cve/CVE-2026-133146) | Ping Identity | PingAM | 2026-12-17 | Fix now |  |
-| [CVE-2026-151754](https://nolgard.com/cve/CVE-2026-151754) | Barracuda Networks | Email Security Gateway (ESG) | 2026-12-17 | Fix now | 0.0115 |
-| [CVE-2026-154269](https://nolgard.com/cve/CVE-2026-154269) | Drupal | Core | 2026-12-17 | Fix this sprint |  |
+| [CVE-2026-146857](https://nolgard.com/cve/CVE-2026-146857) | Mitel | MiCollab | 2026-12-18 | Fix this sprint |  |
+| [CVE-2026-146859](https://nolgard.com/cve/CVE-2026-146859) | Mitel | MiCollab | 2026-12-18 | Fix this sprint |  |
+| [CVE-2026-146868](https://nolgard.com/cve/CVE-2026-146868) | Mitel | MiCollab and MiVoice | 2026-12-18 | Fix this sprint |  |
+| [CVE-2026-146879](https://nolgard.com/cve/CVE-2026-146879) | Mitel | MiCollab | 2026-12-18 | Fix this sprint |  |
+| [CVE-2026-146888](https://nolgard.com/cve/CVE-2026-146888) | Mitel | MiCollab | 2026-12-18 | Fix this sprint |  |
+| [CVE-2026-152070](https://nolgard.com/cve/CVE-2026-152070) | Acronis | Acronis Backup | 2026-12-18 | Fix this sprint | 0.0014 |
+| [CVE-2026-152079](https://nolgard.com/cve/CVE-2026-152079) | Acronis | Acronis Backup | 2026-12-18 | Fix this sprint | 0.0082 |
+| [CVE-2026-155111](https://nolgard.com/cve/CVE-2026-155111) | Mitel | MiCollab | 2026-12-18 | Fix now |  |
+| [CVE-2026-155112](https://nolgard.com/cve/CVE-2026-155112) | Mitel | MiCollab | 2026-12-18 | Fix this sprint |  |
+| [CVE-2026-155117](https://nolgard.com/cve/CVE-2026-155117) | Mitel | MiCollab | 2026-12-18 | Fix this sprint |  |
+| [CVE-2026-133146](https://nolgard.com/cve/CVE-2026-133146) | Ping Identity | PingAM | 2026-12-17 | Fix now | 0.0085 |
+| [CVE-2026-151754](https://nolgard.com/cve/CVE-2026-151754) | Barracuda Networks | Email Security Gateway (ESG) | 2026-12-17 | Fix now | 0.0230 |
+| [CVE-2026-154269](https://nolgard.com/cve/CVE-2026-154269) | Drupal | Core | 2026-12-17 | Fix this sprint | 0.0060 |
 | [CVE-2022-0342](https://nolgard.com/cve/CVE-2022-0342) | Zyxel | Multiple Firewalls | 2026-12-16 | Fix now | 0.9993 |
-| [CVE-2022-26771](https://nolgard.com/cve/CVE-2022-26771) | Apple | Multiple Products | 2026-12-16 | Fix this sprint | 0.0234 |
-| [CVE-2022-32793](https://nolgard.com/cve/CVE-2022-32793) | Apple | Multiple Products | 2026-12-16 | Fix this sprint | 0.0190 |
-| [CVE-2023-45648](https://nolgard.com/cve/CVE-2023-45648) | Apache | Tomcat | 2026-12-16 | Fix this sprint | 0.2519 |
-| [CVE-2024-25608](https://nolgard.com/cve/CVE-2024-25608) | Liferay | Portal and DXP | 2026-12-16 | Fix this sprint | 0.0196 |
-| [CVE-2024-3157](https://nolgard.com/cve/CVE-2024-3157) | Google | Chromium | 2026-12-16 | Fix this sprint | 0.0164 |
-| [CVE-2024-37152](https://nolgard.com/cve/CVE-2024-37152) | Argo Project | Argo CD | 2026-12-16 | Fix this sprint | 0.1862 |
-| [CVE-2024-38474](https://nolgard.com/cve/CVE-2024-38474) | Apache | HTTP Server | 2026-12-16 | Fix now | 0.0411 |
-| [CVE-2025-29927](https://nolgard.com/cve/CVE-2025-29927) | Vercel | Next.js | 2026-12-16 | Fix now | 0.9922 |
-| [CVE-2025-4123](https://nolgard.com/cve/CVE-2025-4123) | Grafana | Grafana | 2026-12-16 | Fix this sprint | 0.9881 |
-| [CVE-2025-4388](https://nolgard.com/cve/CVE-2025-4388) | Liferay | Portal and DXP | 2026-12-16 | Fix this sprint | 0.1656 |
-| [CVE-2025-4576](https://nolgard.com/cve/CVE-2025-4576) | Liferay | Portal and DXP | 2026-12-16 | Fix this sprint | 0.0351 |
+| [CVE-2022-26771](https://nolgard.com/cve/CVE-2022-26771) | Apple | Multiple Products | 2026-12-16 | Fix this sprint | 0.0280 |
 <!-- stats:end -->
 
 ## Fields
