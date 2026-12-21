@@ -10,7 +10,7 @@ A GitHub Actions workflow rebuilds both files once a day and commits them when a
 ## Current snapshot
 
 <!-- stats:start -->
-Last build: 2026-12-20. KEV catalog 2026.12.18, 1861 entries.
+Last build: 2026-12-21. KEV catalog 2026.12.18, 1861 entries.
 
 | Decision | Entries |
 |---|---|
@@ -31,9 +31,9 @@ Latest KEV additions:
 | [CVE-2026-155111](https://nolgard.com/cve/CVE-2026-155111) | Mitel | MiCollab | 2026-12-18 | Fix now | 0.0164 |
 | [CVE-2026-155112](https://nolgard.com/cve/CVE-2026-155112) | Mitel | MiCollab | 2026-12-18 | Fix this sprint | 0.0321 |
 | [CVE-2026-155117](https://nolgard.com/cve/CVE-2026-155117) | Mitel | MiCollab | 2026-12-18 | Fix this sprint | 0.0060 |
-| [CVE-2026-133146](https://nolgard.com/cve/CVE-2026-133146) | Ping Identity | PingAM | 2026-12-17 | Fix now | 0.0239 |
+| [CVE-2026-133146](https://nolgard.com/cve/CVE-2026-133146) | Ping Identity | PingAM | 2026-12-17 | Fix now | 0.0271 |
 | [CVE-2026-151754](https://nolgard.com/cve/CVE-2026-151754) | Barracuda Networks | Email Security Gateway (ESG) | 2026-12-17 | Fix now | 0.0278 |
-| [CVE-2026-154269](https://nolgard.com/cve/CVE-2026-154269) | Drupal | Core | 2026-12-17 | Fix this sprint | 0.0158 |
+| [CVE-2026-154269](https://nolgard.com/cve/CVE-2026-154269) | Drupal | Core | 2026-12-17 | Fix this sprint | 0.0169 |
 | [CVE-2022-0342](https://nolgard.com/cve/CVE-2022-0342) | Zyxel | Multiple Firewalls | 2026-12-16 | Fix now | 0.9993 |
 | [CVE-2022-26771](https://nolgard.com/cve/CVE-2022-26771) | Apple | Multiple Products | 2026-12-16 | Fix this sprint | 0.0280 |
 <!-- stats:end -->
