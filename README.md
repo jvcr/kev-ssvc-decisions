@@ -10,7 +10,7 @@ A GitHub Actions workflow rebuilds both files once a day and commits them when a
 ## Current snapshot
 
 <!-- stats:start -->
-Last build: 2026-12-21. KEV catalog 2026.12.18, 1861 entries.
+Last build: 2026-12-22. KEV catalog 2026.12.18, 1861 entries.
 
 | Decision | Entries |
 |---|---|
@@ -25,12 +25,12 @@ Latest KEV additions:
 | [CVE-2026-146859](https://nolgard.com/cve/CVE-2026-146859) | Mitel | MiCollab | 2026-12-18 | Fix this sprint | 0.0340 |
 | [CVE-2026-146868](https://nolgard.com/cve/CVE-2026-146868) | Mitel | MiCollab and MiVoice | 2026-12-18 | Fix this sprint | 0.0209 |
 | [CVE-2026-146879](https://nolgard.com/cve/CVE-2026-146879) | Mitel | MiCollab | 2026-12-18 | Fix this sprint | 0.0157 |
-| [CVE-2026-146888](https://nolgard.com/cve/CVE-2026-146888) | Mitel | MiCollab | 2026-12-18 | Fix this sprint | 0.0307 |
-| [CVE-2026-152070](https://nolgard.com/cve/CVE-2026-152070) | Acronis | Acronis Backup | 2026-12-18 | Fix this sprint | 0.0080 |
+| [CVE-2026-146888](https://nolgard.com/cve/CVE-2026-146888) | Mitel | MiCollab | 2026-12-18 | Fix this sprint | 0.0408 |
+| [CVE-2026-152070](https://nolgard.com/cve/CVE-2026-152070) | Acronis | Acronis Backup | 2026-12-18 | Fix this sprint | 0.0112 |
 | [CVE-2026-152079](https://nolgard.com/cve/CVE-2026-152079) | Acronis | Acronis Backup | 2026-12-18 | Fix this sprint | 0.0350 |
-| [CVE-2026-155111](https://nolgard.com/cve/CVE-2026-155111) | Mitel | MiCollab | 2026-12-18 | Fix now | 0.0164 |
+| [CVE-2026-155111](https://nolgard.com/cve/CVE-2026-155111) | Mitel | MiCollab | 2026-12-18 | Fix now | 0.0177 |
 | [CVE-2026-155112](https://nolgard.com/cve/CVE-2026-155112) | Mitel | MiCollab | 2026-12-18 | Fix this sprint | 0.0321 |
-| [CVE-2026-155117](https://nolgard.com/cve/CVE-2026-155117) | Mitel | MiCollab | 2026-12-18 | Fix this sprint | 0.0060 |
+| [CVE-2026-155117](https://nolgard.com/cve/CVE-2026-155117) | Mitel | MiCollab | 2026-12-18 | Fix this sprint | 0.0064 |
 | [CVE-2026-133146](https://nolgard.com/cve/CVE-2026-133146) | Ping Identity | PingAM | 2026-12-17 | Fix now | 0.0271 |
 | [CVE-2026-151754](https://nolgard.com/cve/CVE-2026-151754) | Barracuda Networks | Email Security Gateway (ESG) | 2026-12-17 | Fix now | 0.0278 |
 | [CVE-2026-154269](https://nolgard.com/cve/CVE-2026-154269) | Drupal | Core | 2026-12-17 | Fix this sprint | 0.0169 |
