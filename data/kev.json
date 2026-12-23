@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-22T03:30:20.889Z",
- "count": 1861,
- "kev_catalog_version": "2026.12.18",
- "kev_date_released": "2026-12-18T19:46:51.5617Z",
+ "generated_at": "2026-12-23T02:55:26.585Z",
+ "count": 1863,
+ "kev_catalog_version": "2026.12.22",
+ "kev_date_released": "2026-12-22T17:44:22.387Z",
  "decision_model_version": "2026-10-26.r12",
  "mission_assumed": "medium",
  "without_vektor_record": [],
@@ -24,6 +24,86 @@
   }
  },
  "vulnerabilities": [
+  {
+   "cve_id": "CVE-2026-138442",
+   "kev": {
+    "vendor_project": "ServiceNow",
+    "product": "ServiceNow AI Platform",
+    "vulnerability_name": "ServiceNow AI Platform Unsafe Reflection Vulnerability",
+    "date_added": "2026-12-22",
+    "due_date": "2026-12-25",
+    "known_ransomware_campaign_use": "Unknown"
+   },
+   "decision": {
+    "value": "act",
+    "label": "Fix now",
+    "ssvc_table_result": "Act",
+    "sla_days": 3,
+    "policy_floor": null,
+    "inputs": {
+     "exploitation": {
+      "value": "active",
+      "source": "CISA KEV"
+     },
+     "automatable": {
+      "value": "yes",
+      "source": "CVSS vector"
+     },
+     "technical_impact": {
+      "value": "total",
+      "source": "CVSS vector"
+     },
+     "mission": "medium"
+    },
+    "model_version": "2026-10-26.r12"
+   },
+   "epss": {
+    "score": 0.01582,
+    "percentile": 0.76885,
+    "date": "2026-12-19"
+   },
+   "vektor_url": "https://nolgard.com/cve/CVE-2026-138442"
+  },
+  {
+   "cve_id": "CVE-2026-145459",
+   "kev": {
+    "vendor_project": "Apple",
+    "product": "iOS and iPadOS",
+    "vulnerability_name": "Apple iOS and iPadOS SQL Injection Vulnerability",
+    "date_added": "2026-12-22",
+    "due_date": "2026-12-25",
+    "known_ransomware_campaign_use": "Unknown"
+   },
+   "decision": {
+    "value": "attend",
+    "label": "Fix this sprint",
+    "ssvc_table_result": "Attend",
+    "sla_days": 14,
+    "policy_floor": null,
+    "inputs": {
+     "exploitation": {
+      "value": "active",
+      "source": "CISA KEV"
+     },
+     "automatable": {
+      "value": "no",
+      "source": "CVSS vector"
+     },
+     "technical_impact": {
+      "value": "total",
+      "source": "CVSS vector"
+     },
+     "mission": "medium"
+    },
+    "model_version": "2026-10-26.r12"
+   },
+   "epss": {
+    "score": 0.00355,
+    "percentile": 0.30893,
+    "date": "2026-12-22"
+   },
+   "vektor_url": "https://nolgard.com/cve/CVE-2026-145459"
+  },
   {
    "cve_id": "CVE-2026-146857",
    "kev": {
@@ -58,9 +138,9 @@
     "model_version": "2026-10-26.r12"
    },
    "epss": {
-    "score": 0.01649,
-    "percentile": 0.77819,
-    "date": "2026-12-19"
+    "score": 0.01488,
+    "percentile": 0.75506,
+    "date": "2026-12-22"
    },
    "vektor_url": "https://nolgard.com/cve/CVE-2026-146857"
   },
@@ -138,9 +218,9 @@
     "model_version": "2026-10-26.r12"
    },
    "epss": {
-    "score": 0.02095,
-    "percentile": 0.8267,
-    "date": "2026-12-19"
+    "score": 0.02451,
+    "percentile": 0.85276,
+    "date": "2026-12-22"
    },
    "vektor_url": "https://nolgard.com/cve/CVE-2026-146868"
   },
@@ -178,9 +258,9 @@
     "model_version": "2026-10-26.r12"
    },
    "epss": {
-    "score": 0.01572,
-    "percentile": 0.76743,
-    "date": "2026-12-19"
+    "score": 0.01376,
+    "percentile": 0.7359,
+    "date": "2026-12-22"
    },
    "vektor_url": "https://nolgard.com/cve/CVE-2026-146879"
   },
@@ -258,9 +338,9 @@
     "model_version": "2026-10-26.r12"
    },
    "epss": {
-    "score": 0.01124,
-    "percentile": 0.67986,
-    "date": "2026-12-21"
+    "score": 0.01,
+    "percentile": 0.64627,
+    "date": "2026-12-22"
    },
    "vektor_url": "https://nolgard.com/cve/CVE-2026-152070"
   },
@@ -418,9 +498,9 @@
     "model_version": "2026-10-26.r12"
    },
    "epss": {
-    "score": 0.00642,
-    "percentile": 0.52408,
-    "date": "2026-12-21"
+    "score": 0.0057,
+    "percentile": 0.48649,
+    "date": "2026-12-22"
    },
    "vektor_url": "https://nolgard.com/cve/CVE-2026-155117"
   },
@@ -2178,9 +2258,9 @@
     "model_version": "2026-10-26.r12"
    },
    "epss": {
-    "score": 0.40193,
-    "percentile": 0.98675,
-    "date": "2026-12-06"
+    "score": 0.71814,
+    "percentile": 0.99447,
+    "date": "2026-12-22"
    },
    "vektor_url": "https://nolgard.com/cve/CVE-2026-120705"
   },
@@ -2898,9 +2978,9 @@
     "model_version": "2026-10-26.r12"
    },
    "epss": {
-    "score": 0.01243,
-    "percentile": 0.7083,
-    "date": "2026-12-20"
+    "score": 0.01379,
+    "percentile": 0.73654,
+    "date": "2026-12-22"
    },
    "vektor_url": "https://nolgard.com/cve/CVE-2025-42884"
   },
@@ -11588,7 +11668,7 @@
    "cve_id": "CVE-2026-20122",
    "kev": {
     "vendor_project": "Cisco",
-    "product": "Catalyst SD-WAN Manger",
+    "product": "Catalyst SD-WAN Manager",
     "vulnerability_name": "Cisco Catalyst SD-WAN Manager Incorrect Use of Privileged APIs Vulnerability",
     "date_added": "2026-04-20",
     "due_date": "2026-04-23",
@@ -12578,9 +12658,9 @@
     "model_version": "2026-10-26.r12"
    },
    "epss": {
-    "score": 0.00441,
-    "percentile": 0.40083,
-    "date": "2026-12-06"
+    "score": 0.00469,
+    "percentile": 0.42121,
+    "date": "2026-12-22"
    },
    "vektor_url": "https://nolgard.com/cve/CVE-2025-43520"
   },
@@ -14698,9 +14778,9 @@
     "model_version": "2026-10-26.r12"
    },
    "epss": {
-    "score": 0.9925,
-    "percentile": 0.99937,
-    "date": "2026-12-06"
+    "score": 0.9808,
+    "percentile": 0.99913,
+    "date": "2026-12-22"
    },
    "vektor_url": "https://nolgard.com/cve/CVE-2026-24061"
   },
@@ -14938,9 +15018,9 @@
     "model_version": "2026-10-26.r12"
    },
    "epss": {
-    "score": 0.53647,
-    "percentile": 0.99019,
-    "date": "2026-12-06"
+    "score": 0.54877,
+    "percentile": 0.99069,
+    "date": "2026-12-22"
    },
    "vektor_url": "https://nolgard.com/cve/CVE-2026-20045"
   },
@@ -16509,7 +16589,7 @@
    "kev": {
     "vendor_project": "Adobe",
     "product": "Commerce and Magento",
-    "vulnerability_name": "Adobe Commerce and Magento Improper Input Validation Vulnerability",
+    "vulnerability_name": "Adobe Commerce and Magento Improper Input Validation Vulnerability",
     "date_added": "2025-10-24",
     "due_date": "2025-11-14",
     "known_ransomware_campaign_use": "Unknown"
@@ -18508,8 +18588,8 @@
    "cve_id": "CVE-2025-8875",
    "kev": {
     "vendor_project": "N-able",
-    "product": "N-Central",
-    "vulnerability_name": "N-able N-Central Insecure Deserialization Vulnerability",
+    "product": "N-central",
+    "vulnerability_name": "N-able N-central Insecure Deserialization Vulnerability",
     "date_added": "2025-08-13",
     "due_date": "2025-08-20",
     "known_ransomware_campaign_use": "Unknown"
@@ -18548,8 +18628,8 @@
    "cve_id": "CVE-2025-8876",
    "kev": {
     "vendor_project": "N-able",
-    "product": "N-Central",
-    "vulnerability_name": "N-able N-Central Command Injection Vulnerability",
+    "product": "N-central",
+    "vulnerability_name": "N-able N-central Command Injection Vulnerability",
     "date_added": "2025-08-13",
     "due_date": "2025-08-20",
     "known_ransomware_campaign_use": "Unknown"
@@ -27549,7 +27629,7 @@
    "kev": {
     "vendor_project": "Adobe",
     "product": "Flash Player",
-    "vulnerability_name": "Adobe Flash Player Integer Underflow Vulnerablity",
+    "vulnerability_name": "Adobe Flash Player Integer Underflow Vulnerability",
     "date_added": "2024-09-17",
     "due_date": "2024-10-08",
     "known_ransomware_campaign_use": "Unknown"
@@ -27589,7 +27669,7 @@
    "kev": {
     "vendor_project": "Adobe",
     "product": "Flash Player",
-    "vulnerability_name": "Adobe Flash Player Double Free Vulnerablity",
+    "vulnerability_name": "Adobe Flash Player Double Free Vulnerability",
     "date_added": "2024-09-17",
     "due_date": "2024-10-08",
     "known_ransomware_campaign_use": "Unknown"
@@ -31029,7 +31109,7 @@
    "kev": {
     "vendor_project": "Sunhillo",
     "product": "SureLine",
-    "vulnerability_name": "Sunhillo SureLine OS Command Injection Vulnerablity",
+    "vulnerability_name": "Sunhillo SureLine OS Command Injection Vulnerability",
     "date_added": "2024-03-05",
     "due_date": "2024-03-26",
     "known_ransomware_campaign_use": "Unknown"
@@ -48338,9 +48418,9 @@
     "model_version": "2026-10-26.r12"
    },
    "epss": {
-    "score": 0.7444,
-    "percentile": 0.99494,
-    "date": "2026-10-22"
+    "score": 0.96727,
+    "percentile": 0.99885,
+    "date": "2026-12-22"
    },
    "vektor_url": "https://nolgard.com/cve/CVE-2019-1003029"
   },
@@ -57308,7 +57388,7 @@
    "cve_id": "CVE-2017-12231",
    "kev": {
     "vendor_project": "Cisco",
-    "product": "IOS software",
+    "product": "IOS Software",
     "vulnerability_name": "Cisco IOS Software Network Address Translation Denial-of-Service Vulnerability",
     "date_added": "2022-03-03",
     "due_date": "2022-03-24",
@@ -57988,7 +58068,7 @@
    "cve_id": "CVE-2017-6744",
    "kev": {
     "vendor_project": "Cisco",
-    "product": "IOS software",
+    "product": "IOS Software",
     "vulnerability_name": "Cisco IOS Software SNMP Remote Code Execution Vulnerability",
     "date_added": "2022-03-03",
     "due_date": "2022-03-24",
@@ -60668,8 +60748,8 @@
    "cve_id": "CVE-2021-20038",
    "kev": {
     "vendor_project": "SonicWall",
-    "product": "SMA 100 Appliances",
-    "vulnerability_name": "SonicWall SMA 100 Appliances Stack-Based Buffer Overflow Vulnerability",
+    "product": "SMA100 Appliances",
+    "vulnerability_name": "SonicWall SMA100 Appliances Stack-Based Buffer Overflow Vulnerability",
     "date_added": "2022-01-28",
     "due_date": "2022-02-11",
     "known_ransomware_campaign_use": "Known"
@@ -64708,8 +64788,8 @@
    "cve_id": "CVE-2018-7600",
    "kev": {
     "vendor_project": "Drupal",
-    "product": "Drupal Core",
-    "vulnerability_name": "Drupal Core Remote Code Execution Vulnerability",
+    "product": "Drupal core",
+    "vulnerability_name": "Drupal core Remote Code Execution Vulnerability",
     "date_added": "2021-11-03",
     "due_date": "2022-05-03",
     "known_ransomware_campaign_use": "Known"
@@ -67989,7 +68069,7 @@
    "kev": {
     "vendor_project": "Google",
     "product": "Chromium V8",
-    "vulnerability_name": "Google Chromium V8 Incorrect Implementation Vulnerabililty",
+    "vulnerability_name": "Google Chromium V8 Incorrect Implementation Vulnerability",
     "date_added": "2021-11-03",
     "due_date": "2022-05-03",
     "known_ransomware_campaign_use": "Unknown"
