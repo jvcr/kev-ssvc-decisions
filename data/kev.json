@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-23T02:55:26.585Z",
- "count": 1863,
- "kev_catalog_version": "2026.12.22",
- "kev_date_released": "2026-12-22T17:44:22.387Z",
+ "generated_at": "2026-12-24T02:55:23.694Z",
+ "count": 1867,
+ "kev_catalog_version": "2026.12.23",
+ "kev_date_released": "2026-12-23T17:48:01.4745Z",
  "decision_model_version": "2026-10-26.r12",
  "mission_assumed": "medium",
  "without_vektor_record": [],
@@ -24,6 +24,166 @@
   }
  },
  "vulnerabilities": [
+  {
+   "cve_id": "CVE-2026-125615",
+   "kev": {
+    "vendor_project": "Six Apart",
+    "product": "Movable Type",
+    "vulnerability_name": "Six Apart Movable Type OS Command Injection Vulnerability",
+    "date_added": "2026-12-23",
+    "due_date": "2026-12-26",
+    "known_ransomware_campaign_use": "Unknown"
+   },
+   "decision": {
+    "value": "act",
+    "label": "Fix now",
+    "ssvc_table_result": "Act",
+    "sla_days": 3,
+    "policy_floor": null,
+    "inputs": {
+     "exploitation": {
+      "value": "active",
+      "source": "CISA KEV"
+     },
+     "automatable": {
+      "value": "yes",
+      "source": "CISA SSVC"
+     },
+     "technical_impact": {
+      "value": "total",
+      "source": "CISA SSVC"
+     },
+     "mission": "medium"
+    },
+    "model_version": "2026-10-26.r12"
+   },
+   "epss": {
+    "score": 0.26413,
+    "percentile": 0.98088,
+    "date": "2026-12-16"
+   },
+   "vektor_url": "https://nolgard.com/cve/CVE-2026-125615"
+  },
+  {
+   "cve_id": "CVE-2026-144980",
+   "kev": {
+    "vendor_project": "Six Apart",
+    "product": "Movable Type",
+    "vulnerability_name": "Six Apart Movable Type Observable Discrepancy Vulnerability",
+    "date_added": "2026-12-23",
+    "due_date": "2026-12-26",
+    "known_ransomware_campaign_use": "Unknown"
+   },
+   "decision": {
+    "value": "attend",
+    "label": "Fix this sprint",
+    "ssvc_table_result": "Attend",
+    "sla_days": 14,
+    "policy_floor": null,
+    "inputs": {
+     "exploitation": {
+      "value": "active",
+      "source": "CISA KEV"
+     },
+     "automatable": {
+      "value": "yes",
+      "source": "CVSS vector"
+     },
+     "technical_impact": {
+      "value": "partial",
+      "source": "CVSS vector"
+     },
+     "mission": "medium"
+    },
+    "model_version": "2026-10-26.r12"
+   },
+   "epss": {
+    "score": 0.00759,
+    "percentile": 0.5719,
+    "date": "2026-12-23"
+   },
+   "vektor_url": "https://nolgard.com/cve/CVE-2026-144980"
+  },
+  {
+   "cve_id": "CVE-2026-156441",
+   "kev": {
+    "vendor_project": "Quantum",
+    "product": "CatDV",
+    "vulnerability_name": "Quantum CatDV Server Missing Authentication for Critical Function Vulnerability",
+    "date_added": "2026-12-23",
+    "due_date": "2026-12-26",
+    "known_ransomware_campaign_use": "Unknown"
+   },
+   "decision": {
+    "value": "act",
+    "label": "Fix now",
+    "ssvc_table_result": "Act",
+    "sla_days": 3,
+    "policy_floor": null,
+    "inputs": {
+     "exploitation": {
+      "value": "active",
+      "source": "CISA KEV"
+     },
+     "automatable": {
+      "value": "yes",
+      "source": "CISA SSVC"
+     },
+     "technical_impact": {
+      "value": "total",
+      "source": "CISA SSVC"
+     },
+     "mission": "medium"
+    },
+    "model_version": "2026-10-26.r12"
+   },
+   "epss": {
+    "score": 0.00817,
+    "percentile": 0.58992,
+    "date": "2026-12-22"
+   },
+   "vektor_url": "https://nolgard.com/cve/CVE-2026-156441"
+  },
+  {
+   "cve_id": "CVE-2026-156442",
+   "kev": {
+    "vendor_project": "Quantum",
+    "product": "CatDV",
+    "vulnerability_name": "Quantum CatDV Server Improper Neutralization of Special Elements used in an SQL Command Vulnerability",
+    "date_added": "2026-12-23",
+    "due_date": "2026-12-26",
+    "known_ransomware_campaign_use": "Unknown"
+   },
+   "decision": {
+    "value": "attend",
+    "label": "Fix this sprint",
+    "ssvc_table_result": "Attend",
+    "sla_days": 14,
+    "policy_floor": null,
+    "inputs": {
+     "exploitation": {
+      "value": "active",
+      "source": "CISA KEV"
+     },
+     "automatable": {
+      "value": "no",
+      "source": "CISA SSVC"
+     },
+     "technical_impact": {
+      "value": "total",
+      "source": "CISA SSVC"
+     },
+     "mission": "medium"
+    },
+    "model_version": "2026-10-26.r12"
+   },
+   "epss": {
+    "score": 0.00466,
+    "percentile": 0.41879,
+    "date": "2026-12-21"
+   },
+   "vektor_url": "https://nolgard.com/cve/CVE-2026-156442"
+  },
   {
    "cve_id": "CVE-2026-138442",
    "kev": {
@@ -58,9 +218,9 @@
     "model_version": "2026-10-26.r12"
    },
    "epss": {
-    "score": 0.01582,
-    "percentile": 0.76885,
-    "date": "2026-12-19"
+    "score": 0.02836,
+    "percentile": 0.87443,
+    "date": "2026-12-23"
    },
    "vektor_url": "https://nolgard.com/cve/CVE-2026-138442"
   },
@@ -98,9 +258,9 @@
     "model_version": "2026-10-26.r12"
    },
    "epss": {
-    "score": 0.00355,
-    "percentile": 0.30893,
-    "date": "2026-12-22"
+    "score": 0.00574,
+    "percentile": 0.48994,
+    "date": "2026-12-23"
    },
    "vektor_url": "https://nolgard.com/cve/CVE-2026-145459"
   },
@@ -818,9 +978,9 @@
     "model_version": "2026-10-26.r12"
    },
    "epss": {
-    "score": 0.01961,
-    "percentile": 0.814,
-    "date": "2026-12-17"
+    "score": 0.02058,
+    "percentile": 0.8242,
+    "date": "2026-12-23"
    },
    "vektor_url": "https://nolgard.com/cve/CVE-2024-25608"
   },
@@ -10418,9 +10578,9 @@
     "model_version": "2026-10-26.r12"
    },
    "epss": {
-    "score": 0.01456,
-    "percentile": 0.74448,
-    "date": "2026-12-06"
+    "score": 0.01482,
+    "percentile": 0.75476,
+    "date": "2026-12-23"
    },
    "vektor_url": "https://nolgard.com/cve/CVE-2026-8398"
   },
@@ -11058,9 +11218,9 @@
     "model_version": "2026-10-26.r12"
    },
    "epss": {
-    "score": 0.43259,
-    "percentile": 0.9876,
-    "date": "2026-12-06"
+    "score": 0.41528,
+    "percentile": 0.9875,
+    "date": "2026-12-23"
    },
    "vektor_url": "https://nolgard.com/cve/CVE-2026-0300"
   },
@@ -43858,9 +44018,9 @@
     "model_version": "2026-10-26.r12"
    },
    "epss": {
-    "score": 0.21198,
-    "percentile": 0.97585,
-    "date": "2026-10-22"
+    "score": 0.24042,
+    "percentile": 0.97956,
+    "date": "2026-12-23"
    },
    "vektor_url": "https://nolgard.com/cve/CVE-2009-1862"
   },
