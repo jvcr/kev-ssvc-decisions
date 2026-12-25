@@ -10,7 +10,7 @@ A GitHub Actions workflow rebuilds both files once a day and commits them when a
 ## Current snapshot
 
 <!-- stats:start -->
-Last build: 2026-12-24. KEV catalog 2026.12.23, 1867 entries.
+Last build: 2026-12-25. KEV catalog 2026.12.23, 1867 entries.
 
 | Decision | Entries |
 |---|---|
@@ -21,10 +21,10 @@ Latest KEV additions:
 
 | CVE | Vendor | Product | Added to KEV | Decision | EPSS |
 |---|---|---|---|---|---|
-| [CVE-2026-125615](https://nolgard.com/cve/CVE-2026-125615) | Six Apart | Movable Type | 2026-12-23 | Fix now | 0.2641 |
-| [CVE-2026-144980](https://nolgard.com/cve/CVE-2026-144980) | Six Apart | Movable Type | 2026-12-23 | Fix this sprint | 0.0076 |
-| [CVE-2026-156441](https://nolgard.com/cve/CVE-2026-156441) | Quantum | CatDV | 2026-12-23 | Fix now | 0.0082 |
-| [CVE-2026-156442](https://nolgard.com/cve/CVE-2026-156442) | Quantum | CatDV | 2026-12-23 | Fix this sprint | 0.0047 |
+| [CVE-2026-125615](https://nolgard.com/cve/CVE-2026-125615) | Six Apart | Movable Type | 2026-12-23 | Fix now | 0.7463 |
+| [CVE-2026-144980](https://nolgard.com/cve/CVE-2026-144980) | Six Apart | Movable Type | 2026-12-23 | Fix this sprint | 0.0117 |
+| [CVE-2026-156441](https://nolgard.com/cve/CVE-2026-156441) | Quantum | CatDV | 2026-12-23 | Fix now | 0.0140 |
+| [CVE-2026-156442](https://nolgard.com/cve/CVE-2026-156442) | Quantum | CatDV | 2026-12-23 | Fix this sprint | 0.0087 |
 | [CVE-2026-138442](https://nolgard.com/cve/CVE-2026-138442) | ServiceNow | ServiceNow AI Platform | 2026-12-22 | Fix now | 0.0284 |
 | [CVE-2026-145459](https://nolgard.com/cve/CVE-2026-145459) | Apple | iOS and iPadOS | 2026-12-22 | Fix this sprint | 0.0057 |
 | [CVE-2026-146857](https://nolgard.com/cve/CVE-2026-146857) | Mitel | MiCollab | 2026-12-18 | Fix this sprint | 0.0149 |
