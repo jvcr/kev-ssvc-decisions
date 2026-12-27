@@ -10,7 +10,7 @@ A GitHub Actions workflow rebuilds both files once a day and commits them when a
 ## Current snapshot
 
 <!-- stats:start -->
-Last build: 2026-12-26. KEV catalog 2026.12.23, 1867 entries.
+Last build: 2026-12-27. KEV catalog 2026.12.23, 1867 entries.
 
 | Decision | Entries |
 |---|---|
@@ -27,13 +27,13 @@ Latest KEV additions:
 | [CVE-2026-156442](https://nolgard.com/cve/CVE-2026-156442) | Quantum | CatDV | 2026-12-23 | Fix this sprint | 0.0114 |
 | [CVE-2026-138442](https://nolgard.com/cve/CVE-2026-138442) | ServiceNow | ServiceNow AI Platform | 2026-12-22 | Fix now | 0.0313 |
 | [CVE-2026-145459](https://nolgard.com/cve/CVE-2026-145459) | Apple | iOS and iPadOS | 2026-12-22 | Fix this sprint | 0.0184 |
-| [CVE-2026-146857](https://nolgard.com/cve/CVE-2026-146857) | Mitel | MiCollab | 2026-12-18 | Fix this sprint | 0.0149 |
-| [CVE-2026-146859](https://nolgard.com/cve/CVE-2026-146859) | Mitel | MiCollab | 2026-12-18 | Fix this sprint | 0.0340 |
+| [CVE-2026-146857](https://nolgard.com/cve/CVE-2026-146857) | Mitel | MiCollab | 2026-12-18 | Fix this sprint | 0.0163 |
+| [CVE-2026-146859](https://nolgard.com/cve/CVE-2026-146859) | Mitel | MiCollab | 2026-12-18 | Fix this sprint | 0.0556 |
 | [CVE-2026-146868](https://nolgard.com/cve/CVE-2026-146868) | Mitel | MiCollab and MiVoice | 2026-12-18 | Fix this sprint | 0.0245 |
 | [CVE-2026-146879](https://nolgard.com/cve/CVE-2026-146879) | Mitel | MiCollab | 2026-12-18 | Fix this sprint | 0.0138 |
 | [CVE-2026-146888](https://nolgard.com/cve/CVE-2026-146888) | Mitel | MiCollab | 2026-12-18 | Fix this sprint | 0.0408 |
-| [CVE-2026-152070](https://nolgard.com/cve/CVE-2026-152070) | Acronis | Acronis Backup | 2026-12-18 | Fix this sprint | 0.0100 |
-| [CVE-2026-152079](https://nolgard.com/cve/CVE-2026-152079) | Acronis | Acronis Backup | 2026-12-18 | Fix this sprint | 0.0350 |
+| [CVE-2026-152070](https://nolgard.com/cve/CVE-2026-152070) | Acronis | Acronis Backup | 2026-12-18 | Fix this sprint | 0.0092 |
+| [CVE-2026-152079](https://nolgard.com/cve/CVE-2026-152079) | Acronis | Acronis Backup | 2026-12-18 | Fix this sprint | 0.0317 |
 | [CVE-2026-155111](https://nolgard.com/cve/CVE-2026-155111) | Mitel | MiCollab | 2026-12-18 | Fix now | 0.0177 |
 | [CVE-2026-155112](https://nolgard.com/cve/CVE-2026-155112) | Mitel | MiCollab | 2026-12-18 | Fix this sprint | 0.0321 |
 <!-- stats:end -->
