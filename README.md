@@ -10,7 +10,7 @@ A GitHub Actions workflow rebuilds both files once a day and commits them when a
 ## Current snapshot
 
 <!-- stats:start -->
-Last build: 2026-12-27. KEV catalog 2026.12.23, 1867 entries.
+Last build: 2026-12-28. KEV catalog 2026.12.23, 1867 entries.
 
 | Decision | Entries |
 |---|---|
