@@ -10,21 +10,24 @@ A GitHub Actions workflow rebuilds both files once a day and commits them when a
 ## Current snapshot
 
 <!-- stats:start -->
-Last build: 2026-12-28. KEV catalog 2026.12.23, 1867 entries.
+Last build: 2026-12-29. KEV catalog 2026.12.28, 1870 entries.
 
 | Decision | Entries |
 |---|---|
-| Fix now (`act`) | 737 |
-| Fix this sprint (`attend`) | 1130 |
+| Fix now (`act`) | 739 |
+| Fix this sprint (`attend`) | 1131 |
 
 Latest KEV additions:
 
 | CVE | Vendor | Product | Added to KEV | Decision | EPSS |
 |---|---|---|---|---|---|
+| [CVE-2026-139968](https://nolgard.com/cve/CVE-2026-139968) | Six Apart | Movable Type | 2026-12-28 | Fix now | 0.0223 |
+| [CVE-2026-152654](https://nolgard.com/cve/CVE-2026-152654) | SonicWall | SMA1000 Appliances | 2026-12-28 | Fix now | 0.0192 |
+| [CVE-2026-155261](https://nolgard.com/cve/CVE-2026-155261) | Rocket Software | Rocket Terminal Emulator | 2026-12-28 | Fix this sprint | 0.0058 |
 | [CVE-2026-125615](https://nolgard.com/cve/CVE-2026-125615) | Six Apart | Movable Type | 2026-12-23 | Fix now | 0.8246 |
 | [CVE-2026-144980](https://nolgard.com/cve/CVE-2026-144980) | Six Apart | Movable Type | 2026-12-23 | Fix this sprint | 0.0130 |
-| [CVE-2026-156441](https://nolgard.com/cve/CVE-2026-156441) | Quantum | CatDV | 2026-12-23 | Fix now | 0.0162 |
-| [CVE-2026-156442](https://nolgard.com/cve/CVE-2026-156442) | Quantum | CatDV | 2026-12-23 | Fix this sprint | 0.0114 |
+| [CVE-2026-156441](https://nolgard.com/cve/CVE-2026-156441) | Quantum | CatDV | 2026-12-23 | Fix now | 0.0303 |
+| [CVE-2026-156442](https://nolgard.com/cve/CVE-2026-156442) | Quantum | CatDV | 2026-12-23 | Fix this sprint | 0.0217 |
 | [CVE-2026-138442](https://nolgard.com/cve/CVE-2026-138442) | ServiceNow | ServiceNow AI Platform | 2026-12-22 | Fix now | 0.0313 |
 | [CVE-2026-145459](https://nolgard.com/cve/CVE-2026-145459) | Apple | iOS and iPadOS | 2026-12-22 | Fix this sprint | 0.0184 |
 | [CVE-2026-146857](https://nolgard.com/cve/CVE-2026-146857) | Mitel | MiCollab | 2026-12-18 | Fix this sprint | 0.0163 |
@@ -33,9 +36,6 @@ Latest KEV additions:
 | [CVE-2026-146879](https://nolgard.com/cve/CVE-2026-146879) | Mitel | MiCollab | 2026-12-18 | Fix this sprint | 0.0138 |
 | [CVE-2026-146888](https://nolgard.com/cve/CVE-2026-146888) | Mitel | MiCollab | 2026-12-18 | Fix this sprint | 0.0408 |
 | [CVE-2026-152070](https://nolgard.com/cve/CVE-2026-152070) | Acronis | Acronis Backup | 2026-12-18 | Fix this sprint | 0.0092 |
-| [CVE-2026-152079](https://nolgard.com/cve/CVE-2026-152079) | Acronis | Acronis Backup | 2026-12-18 | Fix this sprint | 0.0317 |
-| [CVE-2026-155111](https://nolgard.com/cve/CVE-2026-155111) | Mitel | MiCollab | 2026-12-18 | Fix now | 0.0177 |
-| [CVE-2026-155112](https://nolgard.com/cve/CVE-2026-155112) | Mitel | MiCollab | 2026-12-18 | Fix this sprint | 0.0321 |
 <!-- stats:end -->
 
 ## Fields

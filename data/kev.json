@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-28T02:23:07.755Z",
- "count": 1867,
- "kev_catalog_version": "2026.12.23",
- "kev_date_released": "2026-12-23T17:48:01.4745Z",
+ "generated_at": "2026-12-29T04:24:50.957Z",
+ "count": 1870,
+ "kev_catalog_version": "2026.12.28",
+ "kev_date_released": "2026-12-28T18:50:03.3861Z",
  "decision_model_version": "2026-10-26.r12",
  "mission_assumed": "medium",
  "without_vektor_record": [],
@@ -24,6 +24,126 @@
   }
  },
  "vulnerabilities": [
+  {
+   "cve_id": "CVE-2026-139968",
+   "kev": {
+    "vendor_project": "Six Apart",
+    "product": "Movable Type",
+    "vulnerability_name": "Six Apart Movable Type Code Injection Vulnerability",
+    "date_added": "2026-12-28",
+    "due_date": "2026-12-31",
+    "known_ransomware_campaign_use": "Unknown"
+   },
+   "decision": {
+    "value": "act",
+    "label": "Fix now",
+    "ssvc_table_result": "Act",
+    "sla_days": 3,
+    "policy_floor": null,
+    "inputs": {
+     "exploitation": {
+      "value": "active",
+      "source": "CISA KEV"
+     },
+     "automatable": {
+      "value": "yes",
+      "source": "CISA SSVC"
+     },
+     "technical_impact": {
+      "value": "total",
+      "source": "CISA SSVC"
+     },
+     "mission": "medium"
+    },
+    "model_version": "2026-10-26.r12"
+   },
+   "epss": {
+    "score": 0.02231,
+    "percentile": 0.83829,
+    "date": "2026-12-25"
+   },
+   "vektor_url": "https://nolgard.com/cve/CVE-2026-139968"
+  },
+  {
+   "cve_id": "CVE-2026-152654",
+   "kev": {
+    "vendor_project": "SonicWall",
+    "product": "SMA1000 Appliances",
+    "vulnerability_name": "SonicWall SMA1000 Appliances Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+    "date_added": "2026-12-28",
+    "due_date": "2026-12-31",
+    "known_ransomware_campaign_use": "Unknown"
+   },
+   "decision": {
+    "value": "act",
+    "label": "Fix now",
+    "ssvc_table_result": "Act",
+    "sla_days": 3,
+    "policy_floor": null,
+    "inputs": {
+     "exploitation": {
+      "value": "active",
+      "source": "CISA KEV"
+     },
+     "automatable": {
+      "value": "yes",
+      "source": "CISA SSVC"
+     },
+     "technical_impact": {
+      "value": "total",
+      "source": "CISA SSVC"
+     },
+     "mission": "medium"
+    },
+    "model_version": "2026-10-26.r12"
+   },
+   "epss": {
+    "score": 0.01925,
+    "percentile": 0.81075,
+    "date": "2026-12-20"
+   },
+   "vektor_url": "https://nolgard.com/cve/CVE-2026-152654"
+  },
+  {
+   "cve_id": "CVE-2026-155261",
+   "kev": {
+    "vendor_project": "Rocket Software",
+    "product": "Rocket Terminal Emulator",
+    "vulnerability_name": "Rocket Software Rocket Terminal Emulator Missing Authentication for Critical Function Vulnerability",
+    "date_added": "2026-12-28",
+    "due_date": "2026-12-31",
+    "known_ransomware_campaign_use": "Unknown"
+   },
+   "decision": {
+    "value": "attend",
+    "label": "Fix this sprint",
+    "ssvc_table_result": "Attend",
+    "sla_days": 14,
+    "policy_floor": null,
+    "inputs": {
+     "exploitation": {
+      "value": "active",
+      "source": "CISA KEV"
+     },
+     "automatable": {
+      "value": "yes",
+      "source": "CISA SSVC"
+     },
+     "technical_impact": {
+      "value": "partial",
+      "source": "CISA SSVC"
+     },
+     "mission": "medium"
+    },
+    "model_version": "2026-10-26.r12"
+   },
+   "epss": {
+    "score": 0.00584,
+    "percentile": 0.49432,
+    "date": "2026-12-19"
+   },
+   "vektor_url": "https://nolgard.com/cve/CVE-2026-155261"
+  },
   {
    "cve_id": "CVE-2026-125615",
    "kev": {
@@ -138,9 +258,9 @@
     "model_version": "2026-10-26.r12"
    },
    "epss": {
-    "score": 0.01624,
-    "percentile": 0.77597,
-    "date": "2026-12-25"
+    "score": 0.03033,
+    "percentile": 0.88275,
+    "date": "2026-12-28"
    },
    "vektor_url": "https://nolgard.com/cve/CVE-2026-156441"
   },
@@ -178,9 +298,9 @@
     "model_version": "2026-10-26.r12"
    },
    "epss": {
-    "score": 0.01143,
-    "percentile": 0.68546,
-    "date": "2026-12-25"
+    "score": 0.02174,
+    "percentile": 0.83397,
+    "date": "2026-12-28"
    },
    "vektor_url": "https://nolgard.com/cve/CVE-2026-156442"
   },
@@ -14658,9 +14778,9 @@
     "model_version": "2026-10-26.r12"
    },
    "epss": {
-    "score": 0.88015,
-    "percentile": 0.99764,
-    "date": "2026-12-06"
+    "score": 0.95941,
+    "percentile": 0.99874,
+    "date": "2026-12-28"
    },
    "vektor_url": "https://nolgard.com/cve/CVE-2025-64328"
   },
@@ -38298,9 +38418,9 @@
     "model_version": "2026-10-26.r12"
    },
    "epss": {
-    "score": 0.27076,
-    "percentile": 0.98096,
-    "date": "2026-12-06"
+    "score": 0.28261,
+    "percentile": 0.98215,
+    "date": "2026-12-28"
    },
    "vektor_url": "https://nolgard.com/cve/CVE-2023-28205"
   },
@@ -58978,9 +59098,9 @@
     "model_version": "2026-10-26.r12"
    },
    "epss": {
-    "score": 0.22949,
-    "percentile": 0.97805,
-    "date": "2026-12-06"
+    "score": 0.21713,
+    "percentile": 0.97762,
+    "date": "2026-12-28"
    },
    "vektor_url": "https://nolgard.com/cve/CVE-2019-1297"
   },
