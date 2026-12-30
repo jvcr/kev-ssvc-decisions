@@ -1,11 +1,13 @@
 {
- "generated_at": "2026-12-29T04:24:50.957Z",
- "count": 1870,
- "kev_catalog_version": "2026.12.28",
- "kev_date_released": "2026-12-28T18:50:03.3861Z",
+ "generated_at": "2026-12-30T02:59:53.870Z",
+ "count": 1874,
+ "kev_catalog_version": "2026.12.29",
+ "kev_date_released": "2026-12-29T17:48:43.0698Z",
  "decision_model_version": "2026-10-26.r12",
  "mission_assumed": "medium",
- "without_vektor_record": [],
+ "without_vektor_record": [
+  "CVE-2026-149358"
+ ],
  "sources": {
   "kev": {
    "name": "CISA Known Exploited Vulnerabilities Catalog",
@@ -24,6 +26,140 @@
   }
  },
  "vulnerabilities": [
+  {
+   "cve_id": "CVE-2020-15175",
+   "kev": {
+    "vendor_project": "GLPI Project / Teclib",
+    "product": "GLPI",
+    "vulnerability_name": "Teclib GLPI Files or Directories Accessible to External Parties Vulnerability",
+    "date_added": "2026-12-29",
+    "due_date": "2027-01-01",
+    "known_ransomware_campaign_use": "Unknown"
+   },
+   "decision": {
+    "value": "act",
+    "label": "Fix now",
+    "ssvc_table_result": "Act",
+    "sla_days": 3,
+    "policy_floor": null,
+    "inputs": {
+     "exploitation": {
+      "value": "active",
+      "source": "CISA KEV"
+     },
+     "automatable": {
+      "value": "yes",
+      "source": "CVSS vector"
+     },
+     "technical_impact": {
+      "value": "total",
+      "source": "CVSS vector"
+     },
+     "mission": "medium"
+    },
+    "model_version": "2026-10-26.r12"
+   },
+   "epss": {
+    "score": 0.69859,
+    "percentile": 0.99367,
+    "date": "2026-10-25"
+   },
+   "vektor_url": "https://nolgard.com/cve/CVE-2020-15175"
+  },
+  {
+   "cve_id": "CVE-2026-149358",
+   "kev": {
+    "vendor_project": "CAREL",
+    "product": "boss Supervisors",
+    "vulnerability_name": "CAREL boss Supervisors Use of Weak Credentials Vulnerability",
+    "date_added": "2026-12-29",
+    "due_date": "2027-01-01",
+    "known_ransomware_campaign_use": "Unknown"
+   },
+   "decision": null,
+   "epss": null,
+   "vektor_url": "https://nolgard.com/cve/CVE-2026-149358"
+  },
+  {
+   "cve_id": "CVE-2026-161211",
+   "kev": {
+    "vendor_project": "Validator",
+    "product": "Nu.Validator",
+    "vulnerability_name": "Validator Nu.Validator Improper Control of Generation of Code Vulnerability",
+    "date_added": "2026-12-29",
+    "due_date": "2027-01-01",
+    "known_ransomware_campaign_use": "Unknown"
+   },
+   "decision": {
+    "value": "act",
+    "label": "Fix now",
+    "ssvc_table_result": "Act",
+    "sla_days": 3,
+    "policy_floor": null,
+    "inputs": {
+     "exploitation": {
+      "value": "active",
+      "source": "CISA KEV"
+     },
+     "automatable": {
+      "value": "yes",
+      "source": "CISA SSVC"
+     },
+     "technical_impact": {
+      "value": "total",
+      "source": "CISA SSVC"
+     },
+     "mission": "medium"
+    },
+    "model_version": "2026-10-26.r12"
+   },
+   "epss": {
+    "score": 0.02955,
+    "percentile": 0.87987,
+    "date": "2026-12-29"
+   },
+   "vektor_url": "https://nolgard.com/cve/CVE-2026-161211"
+  },
+  {
+   "cve_id": "CVE-2026-52728",
+   "kev": {
+    "vendor_project": "pluginsGLPI",
+    "product": "GenericObject",
+    "vulnerability_name": "pluginsGLPI GenericObject Improper Control of Generation of Code Vulnerability",
+    "date_added": "2026-12-29",
+    "due_date": "2027-01-01",
+    "known_ransomware_campaign_use": "Unknown"
+   },
+   "decision": {
+    "value": "attend",
+    "label": "Fix this sprint",
+    "ssvc_table_result": "Attend",
+    "sla_days": 14,
+    "policy_floor": null,
+    "inputs": {
+     "exploitation": {
+      "value": "active",
+      "source": "CISA KEV"
+     },
+     "automatable": {
+      "value": "no",
+      "source": "CISA SSVC"
+     },
+     "technical_impact": {
+      "value": "total",
+      "source": "CISA SSVC"
+     },
+     "mission": "medium"
+    },
+    "model_version": "2026-10-26.r12"
+   },
+   "epss": {
+    "score": 0.00685,
+    "percentile": 0.54392,
+    "date": "2026-12-25"
+   },
+   "vektor_url": "https://nolgard.com/cve/CVE-2026-52728"
+  },
   {
    "cve_id": "CVE-2026-139968",
    "kev": {
@@ -58,9 +194,9 @@
     "model_version": "2026-10-26.r12"
    },
    "epss": {
-    "score": 0.02231,
-    "percentile": 0.83829,
-    "date": "2026-12-25"
+    "score": 0.08812,
+    "percentile": 0.95464,
+    "date": "2026-12-29"
    },
    "vektor_url": "https://nolgard.com/cve/CVE-2026-139968"
   },
@@ -98,9 +234,9 @@
     "model_version": "2026-10-26.r12"
    },
    "epss": {
-    "score": 0.01925,
-    "percentile": 0.81075,
-    "date": "2026-12-20"
+    "score": 0.02665,
+    "percentile": 0.86638,
+    "date": "2026-12-29"
    },
    "vektor_url": "https://nolgard.com/cve/CVE-2026-152654"
   },
@@ -138,9 +274,9 @@
     "model_version": "2026-10-26.r12"
    },
    "epss": {
-    "score": 0.00584,
-    "percentile": 0.49432,
-    "date": "2026-12-19"
+    "score": 0.01396,
+    "percentile": 0.74061,
+    "date": "2026-12-29"
    },
    "vektor_url": "https://nolgard.com/cve/CVE-2026-155261"
   },
@@ -407,11 +543,11 @@
      },
      "automatable": {
       "value": "no",
-      "source": "CVSS vector"
+      "source": "CISA SSVC"
      },
      "technical_impact": {
       "value": "total",
-      "source": "CVSS vector"
+      "source": "CISA SSVC"
      },
      "mission": "medium"
     },
@@ -487,11 +623,11 @@
      },
      "automatable": {
       "value": "no",
-      "source": "CVSS vector"
+      "source": "CISA SSVC"
      },
      "technical_impact": {
       "value": "total",
-      "source": "CVSS vector"
+      "source": "CISA SSVC"
      },
      "mission": "medium"
     },
@@ -675,10 +811,10 @@
     "known_ransomware_campaign_use": "Unknown"
    },
    "decision": {
-    "value": "act",
-    "label": "Fix now",
-    "ssvc_table_result": "Act",
-    "sla_days": 3,
+    "value": "attend",
+    "label": "Fix this sprint",
+    "ssvc_table_result": "Attend",
+    "sla_days": 14,
     "policy_floor": null,
     "inputs": {
      "exploitation": {
@@ -686,12 +822,12 @@
       "source": "CISA KEV"
      },
      "automatable": {
-      "value": "yes",
-      "source": "CVSS vector"
+      "value": "no",
+      "source": "CISA SSVC"
      },
      "technical_impact": {
       "value": "total",
-      "source": "CVSS vector"
+      "source": "CISA SSVC"
      },
      "mission": "medium"
     },
@@ -727,11 +863,11 @@
      },
      "automatable": {
       "value": "no",
-      "source": "CVSS vector"
+      "source": "CISA SSVC"
      },
      "technical_impact": {
       "value": "total",
-      "source": "CVSS vector"
+      "source": "CISA SSVC"
      },
      "mission": "medium"
     },
@@ -767,11 +903,11 @@
      },
      "automatable": {
       "value": "no",
-      "source": "CVSS vector"
+      "source": "CISA SSVC"
      },
      "technical_impact": {
       "value": "total",
-      "source": "CVSS vector"
+      "source": "CISA SSVC"
      },
      "mission": "medium"
     },
@@ -1978,9 +2114,9 @@
     "model_version": "2026-10-26.r12"
    },
    "epss": {
-    "score": 0.99906,
-    "percentile": 0.99967,
-    "date": "2026-12-26"
+    "score": 0.98558,
+    "percentile": 0.99922,
+    "date": "2026-12-29"
    },
    "vektor_url": "https://nolgard.com/cve/CVE-2026-105519"
   },
@@ -3498,9 +3634,9 @@
     "model_version": "2026-10-26.r12"
    },
    "epss": {
-    "score": 0.71864,
-    "percentile": 0.99444,
-    "date": "2026-12-15"
+    "score": 0.99476,
+    "percentile": 0.99943,
+    "date": "2026-12-29"
    },
    "vektor_url": "https://nolgard.com/cve/CVE-2026-90436"
   },
@@ -14258,9 +14394,9 @@
     "model_version": "2026-10-26.r12"
    },
    "epss": {
-    "score": 0.73562,
-    "percentile": 0.99474,
-    "date": "2026-12-06"
+    "score": 0.7542,
+    "percentile": 0.99533,
+    "date": "2026-12-29"
    },
    "vektor_url": "https://nolgard.com/cve/CVE-2025-40536"
   },
@@ -14738,9 +14874,9 @@
     "model_version": "2026-10-26.r12"
    },
    "epss": {
-    "score": 0.84181,
-    "percentile": 0.99698,
-    "date": "2026-12-06"
+    "score": 0.85449,
+    "percentile": 0.99727,
+    "date": "2026-12-29"
    },
    "vektor_url": "https://nolgard.com/cve/CVE-2025-40551"
   },
@@ -30018,9 +30154,9 @@
     "model_version": "2026-10-26.r12"
    },
    "epss": {
-    "score": 0.97482,
-    "percentile": 0.99898,
-    "date": "2026-12-06"
+    "score": 0.96046,
+    "percentile": 0.99875,
+    "date": "2026-12-29"
    },
    "vektor_url": "https://nolgard.com/cve/CVE-2024-4358"
   },
@@ -35258,9 +35394,9 @@
     "model_version": "2026-10-26.r12"
    },
    "epss": {
-    "score": 0.04409,
-    "percentile": 0.91616,
-    "date": "2026-12-06"
+    "score": 0.03542,
+    "percentile": 0.89957,
+    "date": "2026-12-29"
    },
    "vektor_url": "https://nolgard.com/cve/CVE-2023-41061"
   },
