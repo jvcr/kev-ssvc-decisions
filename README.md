@@ -10,33 +10,33 @@ A GitHub Actions workflow rebuilds both files once a day and commits them when a
 ## Current snapshot
 
 <!-- stats:start -->
-Last build: 2026-12-30. KEV catalog 2026.12.29, 1874 entries.
+Last build: 2026-12-31. KEV catalog 2026.12.30, 1882 entries.
 
 | Decision | Entries |
 |---|---|
-| Fix now (`act`) | 740 |
-| Fix this sprint (`attend`) | 1133 |
+| Fix now (`act`) | 742 |
+| Fix this sprint (`attend`) | 1139 |
 | No Nolgard record yet | 1 |
 
 Latest KEV additions:
 
 | CVE | Vendor | Product | Added to KEV | Decision | EPSS |
 |---|---|---|---|---|---|
-| [CVE-2020-15175](https://nolgard.com/cve/CVE-2020-15175) | GLPI Project / Teclib | GLPI | 2026-12-29 | Fix now | 0.6986 |
+| [CVE-2026-107101](https://nolgard.com/cve/CVE-2026-107101) | Trellix | Trellix HX Console | 2026-12-30 | Fix this sprint | 0.0081 |
+| [CVE-2026-107105](https://nolgard.com/cve/CVE-2026-107105) | Trellix | Trellix HX Console | 2026-12-30 | Fix this sprint | 0.0080 |
+| [CVE-2026-13403](https://nolgard.com/cve/CVE-2026-13403) | Trellix | Trellix HX Console | 2026-12-30 | Fix now | 0.0068 |
+| [CVE-2026-149566](https://nolgard.com/cve/CVE-2026-149566) | Broadcom | VMware vCenter | 2026-12-30 | Fix this sprint | 0.0126 |
+| [CVE-2026-160616](https://nolgard.com/cve/CVE-2026-160616) | PaperCut | PaperCut NG/MF | 2026-12-30 | Fix this sprint | 0.0054 |
+| [CVE-2026-160618](https://nolgard.com/cve/CVE-2026-160618) | PaperCut | NG/MF | 2026-12-30 | Fix this sprint | 0.0061 |
+| [CVE-2026-160619](https://nolgard.com/cve/CVE-2026-160619) | PaperCut | MF | 2026-12-30 | Fix now | 0.0148 |
+| [CVE-2026-94182](https://nolgard.com/cve/CVE-2026-94182) | PaperCut | PaperCut NG/MF | 2026-12-30 | Fix now | 0.0076 |
+| [CVE-2020-15175](https://nolgard.com/cve/CVE-2020-15175) | GLPI Project / Teclib | GLPI | 2026-12-29 | Fix this sprint | 0.6986 |
 | [CVE-2026-149358](https://nolgard.com/cve/CVE-2026-149358) | CAREL | boss Supervisors | 2026-12-29 |  |  |
-| [CVE-2026-161211](https://nolgard.com/cve/CVE-2026-161211) | Validator | Nu.Validator | 2026-12-29 | Fix now | 0.0295 |
-| [CVE-2026-52728](https://nolgard.com/cve/CVE-2026-52728) | pluginsGLPI | GenericObject | 2026-12-29 | Fix this sprint | 0.0069 |
+| [CVE-2026-161211](https://nolgard.com/cve/CVE-2026-161211) | Validator | Nu.Validator | 2026-12-29 | Fix now | 0.0626 |
+| [CVE-2026-52728](https://nolgard.com/cve/CVE-2026-52728) | pluginsGLPI | GenericObject | 2026-12-29 | Fix this sprint | 0.0211 |
 | [CVE-2026-139968](https://nolgard.com/cve/CVE-2026-139968) | Six Apart | Movable Type | 2026-12-28 | Fix now | 0.0881 |
 | [CVE-2026-152654](https://nolgard.com/cve/CVE-2026-152654) | SonicWall | SMA1000 Appliances | 2026-12-28 | Fix now | 0.0267 |
-| [CVE-2026-155261](https://nolgard.com/cve/CVE-2026-155261) | Rocket Software | Rocket Terminal Emulator | 2026-12-28 | Fix this sprint | 0.0140 |
-| [CVE-2026-125615](https://nolgard.com/cve/CVE-2026-125615) | Six Apart | Movable Type | 2026-12-23 | Fix now | 0.8246 |
-| [CVE-2026-144980](https://nolgard.com/cve/CVE-2026-144980) | Six Apart | Movable Type | 2026-12-23 | Fix this sprint | 0.0130 |
-| [CVE-2026-156441](https://nolgard.com/cve/CVE-2026-156441) | Quantum | CatDV | 2026-12-23 | Fix now | 0.0303 |
-| [CVE-2026-156442](https://nolgard.com/cve/CVE-2026-156442) | Quantum | CatDV | 2026-12-23 | Fix this sprint | 0.0217 |
-| [CVE-2026-138442](https://nolgard.com/cve/CVE-2026-138442) | ServiceNow | ServiceNow AI Platform | 2026-12-22 | Fix now | 0.0313 |
-| [CVE-2026-145459](https://nolgard.com/cve/CVE-2026-145459) | Apple | iOS and iPadOS | 2026-12-22 | Fix this sprint | 0.0184 |
-| [CVE-2026-146857](https://nolgard.com/cve/CVE-2026-146857) | Mitel | MiCollab | 2026-12-18 | Fix this sprint | 0.0163 |
-| [CVE-2026-146859](https://nolgard.com/cve/CVE-2026-146859) | Mitel | MiCollab | 2026-12-18 | Fix this sprint | 0.0556 |
+| [CVE-2026-155261](https://nolgard.com/cve/CVE-2026-155261) | Rocket Software | Rocket Terminal Emulator | 2026-12-28 | Fix this sprint | 0.0160 |
 <!-- stats:end -->
 
 ## Fields

@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-30T02:59:53.870Z",
- "count": 1874,
- "kev_catalog_version": "2026.12.29",
- "kev_date_released": "2026-12-29T17:48:43.0698Z",
+ "generated_at": "2026-12-31T03:03:45.131Z",
+ "count": 1882,
+ "kev_catalog_version": "2026.12.30",
+ "kev_date_released": "2026-12-30T15:51:05.4745Z",
  "decision_model_version": "2026-10-26.r12",
  "mission_assumed": "medium",
  "without_vektor_record": [
@@ -27,13 +27,93 @@
  },
  "vulnerabilities": [
   {
-   "cve_id": "CVE-2020-15175",
+   "cve_id": "CVE-2026-107101",
    "kev": {
-    "vendor_project": "GLPI Project / Teclib",
-    "product": "GLPI",
-    "vulnerability_name": "Teclib GLPI Files or Directories Accessible to External Parties Vulnerability",
-    "date_added": "2026-12-29",
-    "due_date": "2027-01-01",
+    "vendor_project": "Trellix",
+    "product": "Trellix HX Console",
+    "vulnerability_name": "Trellix HX Console Authentication Bypass by Spoofing Vulnerability",
+    "date_added": "2026-12-30",
+    "due_date": "2027-01-02",
+    "known_ransomware_campaign_use": "Unknown"
+   },
+   "decision": {
+    "value": "attend",
+    "label": "Fix this sprint",
+    "ssvc_table_result": "Attend",
+    "sla_days": 14,
+    "policy_floor": null,
+    "inputs": {
+     "exploitation": {
+      "value": "active",
+      "source": "CISA KEV"
+     },
+     "automatable": {
+      "value": "yes",
+      "source": "CISA SSVC"
+     },
+     "technical_impact": {
+      "value": "partial",
+      "source": "CISA SSVC"
+     },
+     "mission": "medium"
+    },
+    "model_version": "2026-10-26.r12"
+   },
+   "epss": {
+    "score": 0.00808,
+    "percentile": 0.58766,
+    "date": "2026-12-25"
+   },
+   "vektor_url": "https://nolgard.com/cve/CVE-2026-107101"
+  },
+  {
+   "cve_id": "CVE-2026-107105",
+   "kev": {
+    "vendor_project": "Trellix",
+    "product": "Trellix HX Console",
+    "vulnerability_name": "Trellix HX Console Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+    "date_added": "2026-12-30",
+    "due_date": "2027-01-02",
+    "known_ransomware_campaign_use": "Unknown"
+   },
+   "decision": {
+    "value": "attend",
+    "label": "Fix this sprint",
+    "ssvc_table_result": "Attend",
+    "sla_days": 14,
+    "policy_floor": null,
+    "inputs": {
+     "exploitation": {
+      "value": "active",
+      "source": "CISA KEV"
+     },
+     "automatable": {
+      "value": "yes",
+      "source": "CISA SSVC"
+     },
+     "technical_impact": {
+      "value": "partial",
+      "source": "CISA SSVC"
+     },
+     "mission": "medium"
+    },
+    "model_version": "2026-10-26.r12"
+   },
+   "epss": {
+    "score": 0.00798,
+    "percentile": 0.58464,
+    "date": "2026-12-25"
+   },
+   "vektor_url": "https://nolgard.com/cve/CVE-2026-107105"
+  },
+  {
+   "cve_id": "CVE-2026-13403",
+   "kev": {
+    "vendor_project": "Trellix",
+    "product": "Trellix HX Console",
+    "vulnerability_name": "Trellix HX Console Server-Side Request Forgery Vulnerability",
+    "date_added": "2026-12-30",
+    "due_date": "2027-01-02",
     "known_ransomware_campaign_use": "Unknown"
    },
    "decision": {
@@ -49,11 +129,251 @@
      },
      "automatable": {
       "value": "yes",
-      "source": "CVSS vector"
+      "source": "CISA SSVC"
      },
      "technical_impact": {
       "value": "total",
-      "source": "CVSS vector"
+      "source": "CISA SSVC"
+     },
+     "mission": "medium"
+    },
+    "model_version": "2026-10-26.r12"
+   },
+   "epss": {
+    "score": 0.00679,
+    "percentile": 0.54055,
+    "date": "2026-12-16"
+   },
+   "vektor_url": "https://nolgard.com/cve/CVE-2026-13403"
+  },
+  {
+   "cve_id": "CVE-2026-149566",
+   "kev": {
+    "vendor_project": "Broadcom",
+    "product": "VMware vCenter",
+    "vulnerability_name": "Broadcom VMware vCenter OS Command Injection Vulnerability",
+    "date_added": "2026-12-30",
+    "due_date": "2027-01-02",
+    "known_ransomware_campaign_use": "Unknown"
+   },
+   "decision": {
+    "value": "attend",
+    "label": "Fix this sprint",
+    "ssvc_table_result": "Attend",
+    "sla_days": 14,
+    "policy_floor": null,
+    "inputs": {
+     "exploitation": {
+      "value": "active",
+      "source": "CISA KEV"
+     },
+     "automatable": {
+      "value": "no",
+      "source": "CISA SSVC"
+     },
+     "technical_impact": {
+      "value": "total",
+      "source": "CISA SSVC"
+     },
+     "mission": "medium"
+    },
+    "model_version": "2026-10-26.r12"
+   },
+   "epss": {
+    "score": 0.01263,
+    "percentile": 0.71243,
+    "date": "2026-12-19"
+   },
+   "vektor_url": "https://nolgard.com/cve/CVE-2026-149566"
+  },
+  {
+   "cve_id": "CVE-2026-160616",
+   "kev": {
+    "vendor_project": "PaperCut",
+    "product": "PaperCut NG/MF",
+    "vulnerability_name": "PaperCut NG/MF Insufficient Granularity of Access Control Vulnerability",
+    "date_added": "2026-12-30",
+    "due_date": "2027-01-13",
+    "known_ransomware_campaign_use": "Unknown"
+   },
+   "decision": {
+    "value": "attend",
+    "label": "Fix this sprint",
+    "ssvc_table_result": "Track",
+    "sla_days": 14,
+    "policy_floor": "active_exploitation",
+    "inputs": {
+     "exploitation": {
+      "value": "active",
+      "source": "CISA KEV"
+     },
+     "automatable": {
+      "value": "no",
+      "source": "CISA SSVC"
+     },
+     "technical_impact": {
+      "value": "partial",
+      "source": "CISA SSVC"
+     },
+     "mission": "medium"
+    },
+    "model_version": "2026-10-26.r12"
+   },
+   "epss": {
+    "score": 0.0054,
+    "percentile": 0.46738,
+    "date": "2026-12-29"
+   },
+   "vektor_url": "https://nolgard.com/cve/CVE-2026-160616"
+  },
+  {
+   "cve_id": "CVE-2026-160618",
+   "kev": {
+    "vendor_project": "PaperCut",
+    "product": "NG/MF",
+    "vulnerability_name": "PaperCut MF External Control of File Name or Path Vulnerability",
+    "date_added": "2026-12-30",
+    "due_date": "2027-01-13",
+    "known_ransomware_campaign_use": "Unknown"
+   },
+   "decision": {
+    "value": "attend",
+    "label": "Fix this sprint",
+    "ssvc_table_result": "Track",
+    "sla_days": 14,
+    "policy_floor": "active_exploitation",
+    "inputs": {
+     "exploitation": {
+      "value": "active",
+      "source": "CISA KEV"
+     },
+     "automatable": {
+      "value": "no",
+      "source": "CISA SSVC"
+     },
+     "technical_impact": {
+      "value": "partial",
+      "source": "CISA SSVC"
+     },
+     "mission": "medium"
+    },
+    "model_version": "2026-10-26.r12"
+   },
+   "epss": {
+    "score": 0.00613,
+    "percentile": 0.50757,
+    "date": "2026-12-29"
+   },
+   "vektor_url": "https://nolgard.com/cve/CVE-2026-160618"
+  },
+  {
+   "cve_id": "CVE-2026-160619",
+   "kev": {
+    "vendor_project": "PaperCut",
+    "product": "MF",
+    "vulnerability_name": "PaperCut MF Deserialization of Untrusted Data Vulnerability",
+    "date_added": "2026-12-30",
+    "due_date": "2027-01-02",
+    "known_ransomware_campaign_use": "Unknown"
+   },
+   "decision": {
+    "value": "act",
+    "label": "Fix now",
+    "ssvc_table_result": "Act",
+    "sla_days": 3,
+    "policy_floor": null,
+    "inputs": {
+     "exploitation": {
+      "value": "active",
+      "source": "CISA KEV"
+     },
+     "automatable": {
+      "value": "yes",
+      "source": "CISA SSVC"
+     },
+     "technical_impact": {
+      "value": "total",
+      "source": "CISA SSVC"
+     },
+     "mission": "medium"
+    },
+    "model_version": "2026-10-26.r12"
+   },
+   "epss": {
+    "score": 0.01479,
+    "percentile": 0.75516,
+    "date": "2026-12-30"
+   },
+   "vektor_url": "https://nolgard.com/cve/CVE-2026-160619"
+  },
+  {
+   "cve_id": "CVE-2026-94182",
+   "kev": {
+    "vendor_project": "PaperCut",
+    "product": "PaperCut NG/MF",
+    "vulnerability_name": "PaperCut NG/MF Weak Authentication Vulnerability",
+    "date_added": "2026-12-30",
+    "due_date": "2027-01-02",
+    "known_ransomware_campaign_use": "Unknown"
+   },
+   "decision": {
+    "value": "act",
+    "label": "Fix now",
+    "ssvc_table_result": "Act",
+    "sla_days": 3,
+    "policy_floor": null,
+    "inputs": {
+     "exploitation": {
+      "value": "active",
+      "source": "CISA KEV"
+     },
+     "automatable": {
+      "value": "yes",
+      "source": "CISA SSVC"
+     },
+     "technical_impact": {
+      "value": "total",
+      "source": "CISA SSVC"
+     },
+     "mission": "medium"
+    },
+    "model_version": "2026-10-26.r12"
+   },
+   "epss": {
+    "score": 0.0076,
+    "percentile": 0.56993,
+    "date": "2026-12-15"
+   },
+   "vektor_url": "https://nolgard.com/cve/CVE-2026-94182"
+  },
+  {
+   "cve_id": "CVE-2020-15175",
+   "kev": {
+    "vendor_project": "GLPI Project / Teclib",
+    "product": "GLPI",
+    "vulnerability_name": "Teclib GLPI Files or Directories Accessible to External Parties Vulnerability",
+    "date_added": "2026-12-29",
+    "due_date": "2027-01-01",
+    "known_ransomware_campaign_use": "Unknown"
+   },
+   "decision": {
+    "value": "attend",
+    "label": "Fix this sprint",
+    "ssvc_table_result": "Attend",
+    "sla_days": 14,
+    "policy_floor": null,
+    "inputs": {
+     "exploitation": {
+      "value": "active",
+      "source": "CISA KEV"
+     },
+     "automatable": {
+      "value": "no",
+      "source": "CISA SSVC"
+     },
+     "technical_impact": {
+      "value": "total",
+      "source": "CISA SSVC"
      },
      "mission": "medium"
     },
@@ -114,9 +434,9 @@
     "model_version": "2026-10-26.r12"
    },
    "epss": {
-    "score": 0.02955,
-    "percentile": 0.87987,
-    "date": "2026-12-29"
+    "score": 0.06258,
+    "percentile": 0.9396,
+    "date": "2026-12-30"
    },
    "vektor_url": "https://nolgard.com/cve/CVE-2026-161211"
   },
@@ -154,9 +474,9 @@
     "model_version": "2026-10-26.r12"
    },
    "epss": {
-    "score": 0.00685,
-    "percentile": 0.54392,
-    "date": "2026-12-25"
+    "score": 0.02113,
+    "percentile": 0.82953,
+    "date": "2026-12-30"
    },
    "vektor_url": "https://nolgard.com/cve/CVE-2026-52728"
   },
@@ -274,9 +594,9 @@
     "model_version": "2026-10-26.r12"
    },
    "epss": {
-    "score": 0.01396,
-    "percentile": 0.74061,
-    "date": "2026-12-29"
+    "score": 0.01601,
+    "percentile": 0.77337,
+    "date": "2026-12-30"
    },
    "vektor_url": "https://nolgard.com/cve/CVE-2026-155261"
   },
@@ -7954,9 +8274,9 @@
     "model_version": "2026-10-26.r12"
    },
    "epss": {
-    "score": 0.99047,
-    "percentile": 0.99931,
-    "date": "2026-12-06"
+    "score": 0.96679,
+    "percentile": 0.99883,
+    "date": "2026-12-30"
    },
    "vektor_url": "https://nolgard.com/cve/CVE-2026-60004"
   },
@@ -21834,9 +22154,9 @@
     "model_version": "2026-10-26.r12"
    },
    "epss": {
-    "score": 0.74559,
-    "percentile": 0.99506,
-    "date": "2026-12-06"
+    "score": 0.73317,
+    "percentile": 0.99485,
+    "date": "2026-12-30"
    },
    "vektor_url": "https://nolgard.com/cve/CVE-2023-44221"
   },
@@ -51314,9 +51634,9 @@
     "model_version": "2026-10-26.r12"
    },
    "epss": {
-    "score": 0.39318,
-    "percentile": 0.98605,
-    "date": "2026-10-22"
+    "score": 0.41747,
+    "percentile": 0.98765,
+    "date": "2026-12-30"
    },
    "vektor_url": "https://nolgard.com/cve/CVE-2013-3660"
   },
@@ -73954,9 +74274,9 @@
     "model_version": "2026-10-26.r12"
    },
    "epss": {
-    "score": 0.40062,
-    "percentile": 0.98631,
-    "date": "2026-10-22"
+    "score": 0.35467,
+    "percentile": 0.98543,
+    "date": "2026-12-30"
    },
    "vektor_url": "https://nolgard.com/cve/CVE-2021-34448"
   },
