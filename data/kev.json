@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-31T03:03:45.131Z",
- "count": 1882,
- "kev_catalog_version": "2026.12.30",
- "kev_date_released": "2026-12-30T15:51:05.4745Z",
+ "generated_at": "2027-01-01T03:14:03.667Z",
+ "count": 1883,
+ "kev_catalog_version": "2026.12.31",
+ "kev_date_released": "2026-12-31T16:00:17.7836Z",
  "decision_model_version": "2026-10-26.r12",
  "mission_assumed": "medium",
  "without_vektor_record": [
@@ -26,6 +26,46 @@
   }
  },
  "vulnerabilities": [
+  {
+   "cve_id": "CVE-2026-160777",
+   "kev": {
+    "vendor_project": "Halo Service Solutions",
+    "product": "HaloPSA",
+    "vulnerability_name": "Halo Service Solutions HaloPSA Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+    "date_added": "2026-12-31",
+    "due_date": "2027-01-03",
+    "known_ransomware_campaign_use": "Unknown"
+   },
+   "decision": {
+    "value": "act",
+    "label": "Fix now",
+    "ssvc_table_result": "Act",
+    "sla_days": 3,
+    "policy_floor": null,
+    "inputs": {
+     "exploitation": {
+      "value": "active",
+      "source": "CISA KEV"
+     },
+     "automatable": {
+      "value": "yes",
+      "source": "CISA SSVC"
+     },
+     "technical_impact": {
+      "value": "total",
+      "source": "CISA SSVC"
+     },
+     "mission": "medium"
+    },
+    "model_version": "2026-10-26.r12"
+   },
+   "epss": {
+    "score": 0.01446,
+    "percentile": 0.74932,
+    "date": "2026-12-30"
+   },
+   "vektor_url": "https://nolgard.com/cve/CVE-2026-160777"
+  },
   {
    "cve_id": "CVE-2026-107101",
    "kev": {
@@ -60,9 +100,9 @@
     "model_version": "2026-10-26.r12"
    },
    "epss": {
-    "score": 0.00808,
-    "percentile": 0.58766,
-    "date": "2026-12-25"
+    "score": 0.01346,
+    "percentile": 0.73158,
+    "date": "2026-12-31"
    },
    "vektor_url": "https://nolgard.com/cve/CVE-2026-107101"
   },
@@ -100,9 +140,9 @@
     "model_version": "2026-10-26.r12"
    },
    "epss": {
-    "score": 0.00798,
-    "percentile": 0.58464,
-    "date": "2026-12-25"
+    "score": 0.01399,
+    "percentile": 0.74177,
+    "date": "2026-12-31"
    },
    "vektor_url": "https://nolgard.com/cve/CVE-2026-107105"
   },
@@ -140,9 +180,9 @@
     "model_version": "2026-10-26.r12"
    },
    "epss": {
-    "score": 0.00679,
-    "percentile": 0.54055,
-    "date": "2026-12-16"
+    "score": 0.0167,
+    "percentile": 0.78287,
+    "date": "2026-12-31"
    },
    "vektor_url": "https://nolgard.com/cve/CVE-2026-13403"
   },
@@ -180,9 +220,9 @@
     "model_version": "2026-10-26.r12"
    },
    "epss": {
-    "score": 0.01263,
-    "percentile": 0.71243,
-    "date": "2026-12-19"
+    "score": 0.02206,
+    "percentile": 0.83692,
+    "date": "2026-12-31"
    },
    "vektor_url": "https://nolgard.com/cve/CVE-2026-149566"
   },
@@ -220,9 +260,9 @@
     "model_version": "2026-10-26.r12"
    },
    "epss": {
-    "score": 0.0054,
-    "percentile": 0.46738,
-    "date": "2026-12-29"
+    "score": 0.00983,
+    "percentile": 0.6426,
+    "date": "2026-12-31"
    },
    "vektor_url": "https://nolgard.com/cve/CVE-2026-160616"
   },
@@ -260,9 +300,9 @@
     "model_version": "2026-10-26.r12"
    },
    "epss": {
-    "score": 0.00613,
-    "percentile": 0.50757,
-    "date": "2026-12-29"
+    "score": 0.01024,
+    "percentile": 0.65452,
+    "date": "2026-12-31"
    },
    "vektor_url": "https://nolgard.com/cve/CVE-2026-160618"
   },
@@ -300,9 +340,9 @@
     "model_version": "2026-10-26.r12"
    },
    "epss": {
-    "score": 0.01479,
-    "percentile": 0.75516,
-    "date": "2026-12-30"
+    "score": 0.03891,
+    "percentile": 0.90877,
+    "date": "2026-12-31"
    },
    "vektor_url": "https://nolgard.com/cve/CVE-2026-160619"
   },
@@ -340,9 +380,9 @@
     "model_version": "2026-10-26.r12"
    },
    "epss": {
-    "score": 0.0076,
-    "percentile": 0.56993,
-    "date": "2026-12-15"
+    "score": 0.01693,
+    "percentile": 0.78588,
+    "date": "2026-12-31"
    },
    "vektor_url": "https://nolgard.com/cve/CVE-2026-94182"
   },
@@ -554,9 +594,9 @@
     "model_version": "2026-10-26.r12"
    },
    "epss": {
-    "score": 0.02665,
-    "percentile": 0.86638,
-    "date": "2026-12-29"
+    "score": 0.0739,
+    "percentile": 0.94767,
+    "date": "2026-12-31"
    },
    "vektor_url": "https://nolgard.com/cve/CVE-2026-152654"
   },
@@ -3874,9 +3914,9 @@
     "model_version": "2026-10-26.r12"
    },
    "epss": {
-    "score": 0.0309,
-    "percentile": 0.8816,
-    "date": "2026-12-06"
+    "score": 0.0327,
+    "percentile": 0.89169,
+    "date": "2026-12-31"
    },
    "vektor_url": "https://nolgard.com/cve/CVE-2024-10441"
   },
@@ -17234,9 +17274,9 @@
     "model_version": "2026-10-26.r12"
    },
    "epss": {
-    "score": 0.13737,
-    "percentile": 0.96617,
-    "date": "2026-12-06"
+    "score": 0.11682,
+    "percentile": 0.96309,
+    "date": "2026-12-31"
    },
    "vektor_url": "https://nolgard.com/cve/CVE-2025-41244"
   },
@@ -20634,9 +20674,9 @@
     "model_version": "2026-10-26.r12"
    },
    "epss": {
-    "score": 0.0788,
-    "percentile": 0.94876,
-    "date": "2026-12-06"
+    "score": 0.05737,
+    "percentile": 0.93492,
+    "date": "2026-12-31"
    },
    "vektor_url": "https://nolgard.com/cve/CVE-2023-0386"
   },
@@ -20754,9 +20794,9 @@
     "model_version": "2026-10-26.r12"
    },
    "epss": {
-    "score": 0.95473,
-    "percentile": 0.99867,
-    "date": "2026-12-06"
+    "score": 0.96554,
+    "percentile": 0.99881,
+    "date": "2026-12-31"
    },
    "vektor_url": "https://nolgard.com/cve/CVE-2025-24016"
   },
@@ -34874,9 +34914,9 @@
     "model_version": "2026-10-26.r12"
    },
    "epss": {
-    "score": 0.00971,
-    "percentile": 0.63148,
-    "date": "2026-12-06"
+    "score": 0.00979,
+    "percentile": 0.6415,
+    "date": "2026-12-31"
    },
    "vektor_url": "https://nolgard.com/cve/CVE-2023-42824"
   },
@@ -68994,9 +69034,9 @@
     "model_version": "2026-10-26.r12"
    },
    "epss": {
-    "score": 0.36514,
-    "percentile": 0.98493,
-    "date": "2026-10-22"
+    "score": 0.33664,
+    "percentile": 0.98477,
+    "date": "2026-12-31"
    },
    "vektor_url": "https://nolgard.com/cve/CVE-2020-17144"
   },
