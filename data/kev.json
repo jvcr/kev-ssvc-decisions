@@ -1,13 +1,11 @@
 {
- "generated_at": "2027-01-01T03:14:03.667Z",
+ "generated_at": "2027-01-02T02:55:20.607Z",
  "count": 1883,
  "kev_catalog_version": "2026.12.31",
  "kev_date_released": "2026-12-31T16:00:17.7836Z",
  "decision_model_version": "2026-10-26.r12",
  "mission_assumed": "medium",
- "without_vektor_record": [
-  "CVE-2026-149358"
- ],
+ "without_vektor_record": [],
  "sources": {
   "kev": {
    "name": "CISA Known Exploited Vulnerabilities Catalog",
@@ -60,9 +58,9 @@
     "model_version": "2026-10-26.r12"
    },
    "epss": {
-    "score": 0.01446,
-    "percentile": 0.74932,
-    "date": "2026-12-30"
+    "score": 0.08548,
+    "percentile": 0.95366,
+    "date": "2027-01-01"
    },
    "vektor_url": "https://nolgard.com/cve/CVE-2026-160777"
   },
@@ -180,9 +178,9 @@
     "model_version": "2026-10-26.r12"
    },
    "epss": {
-    "score": 0.0167,
-    "percentile": 0.78287,
-    "date": "2026-12-31"
+    "score": 0.03171,
+    "percentile": 0.88833,
+    "date": "2027-01-01"
    },
    "vektor_url": "https://nolgard.com/cve/CVE-2026-13403"
   },
@@ -220,9 +218,9 @@
     "model_version": "2026-10-26.r12"
    },
    "epss": {
-    "score": 0.02206,
-    "percentile": 0.83692,
-    "date": "2026-12-31"
+    "score": 0.04528,
+    "percentile": 0.92083,
+    "date": "2027-01-01"
    },
    "vektor_url": "https://nolgard.com/cve/CVE-2026-149566"
   },
@@ -436,7 +434,29 @@
     "due_date": "2027-01-01",
     "known_ransomware_campaign_use": "Unknown"
    },
-   "decision": null,
+   "decision": {
+    "value": "act",
+    "label": "Fix now",
+    "ssvc_table_result": "Act",
+    "sla_days": 3,
+    "policy_floor": null,
+    "inputs": {
+     "exploitation": {
+      "value": "active",
+      "source": "CISA KEV"
+     },
+     "automatable": {
+      "value": "yes",
+      "source": "CVSS vector"
+     },
+     "technical_impact": {
+      "value": "total",
+      "source": "CVSS vector"
+     },
+     "mission": "medium"
+    },
+    "model_version": "2026-10-26.r12"
+   },
    "epss": null,
    "vektor_url": "https://nolgard.com/cve/CVE-2026-149358"
   },
@@ -554,9 +574,9 @@
     "model_version": "2026-10-26.r12"
    },
    "epss": {
-    "score": 0.08812,
-    "percentile": 0.95464,
-    "date": "2026-12-29"
+    "score": 0.10898,
+    "percentile": 0.9614,
+    "date": "2027-01-01"
    },
    "vektor_url": "https://nolgard.com/cve/CVE-2026-139968"
   },
@@ -2994,9 +3014,9 @@
     "model_version": "2026-10-26.r12"
    },
    "epss": {
-    "score": 0.64275,
-    "percentile": 0.99268,
-    "date": "2026-12-26"
+    "score": 0.66288,
+    "percentile": 0.99317,
+    "date": "2027-01-01"
    },
    "vektor_url": "https://nolgard.com/cve/CVE-2026-61500"
   },
@@ -6234,9 +6254,9 @@
     "model_version": "2026-10-26.r12"
    },
    "epss": {
-    "score": 0.83116,
-    "percentile": 0.99685,
-    "date": "2026-12-26"
+    "score": 0.84134,
+    "percentile": 0.99702,
+    "date": "2027-01-01"
    },
    "vektor_url": "https://nolgard.com/cve/CVE-2026-88771"
   },
@@ -6634,9 +6654,9 @@
     "model_version": "2026-10-26.r12"
    },
    "epss": {
-    "score": 0.64642,
-    "percentile": 0.99276,
-    "date": "2026-12-26"
+    "score": 0.66638,
+    "percentile": 0.99326,
+    "date": "2027-01-01"
    },
    "vektor_url": "https://nolgard.com/cve/CVE-2026-94127"
   },
@@ -16274,9 +16294,9 @@
     "model_version": "2026-10-26.r12"
    },
    "epss": {
-    "score": 0.5622,
-    "percentile": 0.99073,
-    "date": "2026-12-06"
+    "score": 0.57837,
+    "percentile": 0.99136,
+    "date": "2027-01-01"
    },
    "vektor_url": "https://nolgard.com/cve/CVE-2025-14611"
   },
@@ -19474,9 +19494,9 @@
     "model_version": "2026-10-26.r12"
    },
    "epss": {
-    "score": 0.43241,
-    "percentile": 0.98725,
-    "date": "2026-10-22"
+    "score": 0.44861,
+    "percentile": 0.9885,
+    "date": "2027-01-01"
    },
    "vektor_url": "https://nolgard.com/cve/CVE-2007-0671"
   },
@@ -36034,9 +36054,9 @@
     "model_version": "2026-10-26.r12"
    },
    "epss": {
-    "score": 0.33392,
-    "percentile": 0.98458,
-    "date": "2026-12-26"
+    "score": 0.34549,
+    "percentile": 0.98512,
+    "date": "2027-01-01"
    },
    "vektor_url": "https://nolgard.com/cve/CVE-2023-26359"
   },
